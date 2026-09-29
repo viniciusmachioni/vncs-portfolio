@@ -140,7 +140,7 @@ export const translations: Record<Lang, Dictionary> = {
         },
         {
           title: "IA como ferramenta, não enfeite",
-          body: "Geração de questões no Gabarita, conversão de violações de acessibilidade em código no Ally-AI e validação de serviços por foto no IAtrix.",
+          body: "Geração de questões no Certeon, conversão de violações de acessibilidade em código no Ally-AI e validação de serviços por foto no IAtrix.",
         },
       ],
     },
@@ -348,7 +348,7 @@ export const translations: Record<Lang, Dictionary> = {
         },
         {
           title: "AI as a tool, not a gimmick",
-          body: "Question generation in Gabarita, turning accessibility violations into code in Ally-AI, and photo-based service validation in IAtrix.",
+          body: "Question generation in Certeon, turning accessibility violations into code in Ally-AI, and photo-based service validation in IAtrix.",
         },
       ],
     },

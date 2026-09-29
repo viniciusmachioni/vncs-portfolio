@@ -14,14 +14,14 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 1,
-    title: "Gabarita",
+    title: "Certeon",
     description: {
       pt: "Banco de questões para provas de residência médica: ingestão de provas em PDF, estudo com repetição espaçada e painel de revisão com caderno de erros, além de geração de questões por IA com processamento em background via pg-boss.",
       en: "Question bank for medical residency exams: PDF exam ingestion, spaced-repetition study, and a review dashboard with an error notebook, plus AI-generated questions processed in the background via pg-boss.",
     },
     tags: ["NEXT.JS", "PRISMA", "POSTGRESQL", "PG-BOSS"],
-    image: "/projetos/gabarita.webp",
-    liveUrl: "https://gabaritamed.com",
+    image: "/projetos/certeon.webp",
+    liveUrl: "https://certeon.com.br",
   },
   {
     id: 2,
