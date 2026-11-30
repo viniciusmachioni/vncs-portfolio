@@ -104,9 +104,10 @@ export function iniciar(raiz: HTMLElement): () => void {
     const timers: number[] = [];
     const depois = (fn: () => void, ms: number) => timers.push(window.setTimeout(fn, ms));
 
-    const nome1 = SplitText.create(".nome .linha:first-child .ln", { type: "chars", charsClass: "char" }).chars;
-    const nome2 = SplitText.create(".nome .linha:last-child .ln", { type: "chars", charsClass: "char" }).chars;
-    const rodape = SplitText.create(".rodape-nome .ln", { type: "chars", charsClass: "char" }).chars;
+    // aria "none": o texto já tem cópia para leitor de tela (.sr) e o visual é aria-hidden.
+    const nome1 = SplitText.create(".nome .linha:nth-child(2) .ln", { type: "chars", charsClass: "char", aria: "none" }).chars;
+    const nome2 = SplitText.create(".nome .linha:nth-child(3) .ln", { type: "chars", charsClass: "char", aria: "none" }).chars;
+    const rodape = SplitText.create(".rodape-nome .ln", { type: "chars", charsClass: "char", aria: "none" }).chars;
 
     // ---------- HERO: grade desce, wireframes piscam, letras sobem girando, foto abre ----------
     const heroTl = gsap
@@ -117,7 +118,7 @@ export function iniciar(raiz: HTMLElement): () => void {
       .from(nome1, { yPercent: 118, rotation: 9, transformOrigin: "0% 100%", duration: 1.25, stagger: 0.04 }, 0.02)
       .from(nome2, { yPercent: 118, rotation: 9, transformOrigin: "0% 100%", duration: 1.25, stagger: 0.04 }, 0.16)
       .to(".hero-topo > *", { opacity: 1, y: 0, duration: 0.8, stagger: 0.08 }, 0.35)
-      .to(".retrato-janela", { clipPath: "inset(0% 0 0 0)", duration: 1.3, ease: "expo.inOut" }, 0.35)
+      .to(".retrato-cortina", { yPercent: -101, duration: 1.3, ease: "expo.inOut" }, 0.35)
       .to(".retrato img", { scale: 1, duration: 1.8, ease: "expo.out" }, 0.5)
       .to(".intro", { opacity: 1, y: 0, duration: 0.9 }, 0.55)
       .to(".ctas", { opacity: 1, y: 0, duration: 0.9 }, 0.65)
@@ -157,7 +158,7 @@ export function iniciar(raiz: HTMLElement): () => void {
 
     // ---------- Ao sair do hero: as linhas do nome se abrem para os lados, a foto sobe ----------
     const sai = { trigger: hero, start: "top top", end: "bottom top", scrub: 0.6 };
-    gsap.to(".nome .linha:first-child .ln", { xPercent: -14, scrollTrigger: sai });
+    gsap.to(".nome .linha:nth-child(2) .ln", { xPercent: -14, scrollTrigger: sai });
     gsap.to(".nome .linha:last-child .ln", { xPercent: 10, scrollTrigger: sai });
     gsap.to(".retrato", { yPercent: -18, scrollTrigger: sai });
     gsap.to(".hero-texto", { yPercent: -30, opacity: 0.2, scrollTrigger: sai });
@@ -192,9 +193,11 @@ export function iniciar(raiz: HTMLElement): () => void {
     // ---------- Manifesto: cada palavra acende conforme a rolagem ----------
     SplitText.create(".manifesto-texto", {
       type: "words",
+      aria: "none",
       autoSplit: true,
+      // Apagada, cada palavra ainda passa de 3:1 (texto grande): 0,4 no claro e 0,7 no vermelho.
       onSplit: (self) =>
-        gsap.fromTo(self.words, { opacity: 0.16 }, {
+        gsap.fromTo(self.words, { opacity: (_: number, el: Element) => (el.closest(".destaque") ? 0.7 : 0.4) }, {
           opacity: 1, ease: "none", stagger: 0.05,
           scrollTrigger: { trigger: ".manifesto-texto", start: "top 82%", end: "bottom 45%", scrub: true },
         }),

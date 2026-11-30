@@ -137,8 +137,9 @@ function Pagina({ lang, t }: { lang: Lang; t: Dictionary }) {
           </div>
 
           <h1 id="nome" className="nome bloco" data-medida="h1">
-            <span className="linha"><span className="ln">Vinicius</span></span>
-            <span className="linha"><span className="ln">Machioni</span></span>
+            <span className="sr">Vinicius Machioni</span>
+            <span className="linha" aria-hidden="true"><span className="ln">Vinicius</span></span>
+            <span className="linha" aria-hidden="true"><span className="ln">Machioni</span></span>
           </h1>
 
           <div className="hero-pe">
@@ -155,7 +156,9 @@ function Pagina({ lang, t }: { lang: Lang; t: Dictionary }) {
               <span className="mira mira-a" aria-hidden="true" /><span className="mira mira-b" aria-hidden="true" />
               <span className="mira mira-c" aria-hidden="true" /><span className="mira mira-d" aria-hidden="true" />
               <div className="retrato-janela">
-                <Image src="/vinicius-machioni.jpg" width={640} height={800} alt={t.hero.fotoAlt} sizes="(max-width: 900px) 60vw, 260px" priority />
+                <Image src="/vinicius-machioni.jpg" width={640} height={800} alt={t.hero.fotoAlt} sizes="(max-width: 900px) 60vw, 260px" priority fetchPriority="high" />
+                {/* Cortina por cima (não clip-path): a foto é pintada logo e conta como LCP. */}
+                <span className="retrato-cortina" aria-hidden="true" />
               </div>
             </figure>
             <p className="rolar" aria-hidden="true"><span>{t.hero.rolar}</span><i /></p>
@@ -178,7 +181,8 @@ function Pagina({ lang, t }: { lang: Lang; t: Dictionary }) {
         {/* MANIFESTO: acende palavra por palavra com a rolagem */}
         <section className="manifesto" aria-label={t.manifesto.anot}>
           <p className="anot" aria-hidden="true">{t.manifesto.anot}</p>
-          <p className="manifesto-texto">{rico(t.manifesto.texto)}</p>
+          <p className="sr">{t.manifesto.texto.replace(/\*/g, "")}</p>
+          <p className="manifesto-texto" aria-hidden="true">{rico(t.manifesto.texto)}</p>
         </section>
 
         {/* PROJETOS: no desktop, os 3 casos passam na horizontal com a rolagem */}

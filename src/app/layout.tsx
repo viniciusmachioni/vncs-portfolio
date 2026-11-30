@@ -16,6 +16,8 @@ const mono = JetBrains_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
   weight: ["400", "500", "600"],
+  // Sem preload: a mono não aparece no primeiro quadro e disputaria banda com o retrato (LCP).
+  preload: false,
   display: "swap",
 });
 

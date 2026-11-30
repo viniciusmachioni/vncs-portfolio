@@ -180,7 +180,8 @@ ul, ol { list-style: none; }
 .intro .destaque { color: var(--red-claro); }
 .ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .retrato { grid-column: 9 / 12; justify-self: end; width: min(100%, 31svh * 0.8); position: relative; }
-.retrato-janela { overflow: hidden; aspect-ratio: 4 / 5; }
+.retrato-janela { overflow: hidden; aspect-ratio: 4 / 5; position: relative; }
+.retrato-cortina { display: none; }
 .retrato img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.08) brightness(0.92); }
 .js:not(.remonta) .retrato img { transform: scale(1.15); }
 .mira { position: absolute; width: 14px; height: 14px; border-color: var(--red); border-style: solid; border-width: 0; z-index: 2; }
@@ -441,7 +442,7 @@ ul, ol { list-style: none; }
 .js:not(.remonta) [data-reveal] { opacity: 0; transform: translateY(26px); }
 .js:not(.remonta) .grade span { transform: scaleY(0); }
 .js:not(.remonta) .hero-topo > *, .js:not(.remonta) .intro, .js:not(.remonta) .ctas, .js:not(.remonta) .rolar { opacity: 0; transform: translateY(18px); }
-.js:not(.remonta) .retrato-janela { clip-path: inset(100% 0 0 0); }
+.js:not(.remonta) .retrato-cortina { display: block; position: absolute; inset: -1px; background: var(--fundo); }
 .js:not(.remonta) .mira { opacity: 0; transform: scale(0.4); }
 .js:not(.remonta) .nome .ln { visibility: hidden; }
 
