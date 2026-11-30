@@ -41,7 +41,7 @@ Anotado ao fim de uma conversa sobre renda e foco, para continuar numa sessão n
 ## Referências e ferramentas (30/11, 2ª sessão)
 - **Referências:** [`referencias/PORTFOLIOS.md`](referencias/PORTFOLIOS.md) traz 21 portfólios analisados quadro a quadro, as galerias para garimpar e 3 ideias de direção. As tiras de movimento ficam em `Downloads/landing/referencias/capturas/dev-*/movimento.jpg`.
 - **Skills do projeto** (`.claude/skills/`, versões em `skills-lock.json`): de movimento (animate, choreograph, emil-design-eng, animation-performance, review-animations, find-animation-opportunities, animation-vocabulary, break-ui, make-interfaces-feel-better), de qualidade (core-web-vitals, accessibility, performance, better-colors) e as oficiais do GSAP (react, scrolltrigger, timeline, performance). As skills `gsap-*` mandam recomendar GSAP por padrão, mas **a ordem de técnica acima vale mais** (CSS → View Transitions → biblioteca só se precisar).
-- **MCP do Scrolltide** em `.mcp.json`: só funciona com assinatura anual (US$ 108/ano) ou vitalícia, e os outros planos são recusados no login.
+- **MCP do Scrolltide:** removido em 30/11 (só funcionava com assinatura anual ou vitalícia).
 
 ## Decidido em 30/11 (2ª sessão)
 - **Direção: "A interface se monta"** (escolha do Vinicius entre 3). Os blocos nascem como wireframe tracejado com medidas em vermelho de marcação e depois "resolvem" para o conteúdo. Depois de montado, passar o mouse mostra a régua de novo.
