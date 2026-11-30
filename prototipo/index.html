@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vinicius Machioni · Front-end engineer (protótipo v2)</title>
+  <meta name="description" content="Protótipo do redesign: a interface se monta.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Protótipo: fontes do Google. Na versão final, self-hosted com next/font. -->
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Liga as animações só com JS; se o main.js não rodar em 3 s, mostra tudo (nada fica preso invisível).
+    document.documentElement.classList.add('js');
+    setTimeout(function () { if (!window.__ok) document.documentElement.classList.remove('js'); }, 3000);
+  </script>
+  <link rel="stylesheet" href="../node_modules/lenis/dist/lenis.css">
+  <!-- Protótipo: bibliotecas direto do node_modules. Na versão final entram por import, carregadas sob demanda. -->
+  <script src="../node_modules/gsap/dist/gsap.min.js" defer></script>
+  <script src="../node_modules/gsap/dist/ScrollTrigger.min.js" defer></script>
+  <script src="../node_modules/gsap/dist/SplitText.min.js" defer></script>
+  <script src="../node_modules/lenis/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo" viewBox="40 42 556 538">
+      <path fill="var(--logo-v)" d="M48 50h134l131 393 79-247h144L394 572H232z"/>
+      <polygon fill="var(--logo-f4)" points="408,178 552,178 546,195 402,195"/>
+      <polygon fill="var(--logo-f3)" points="423,162 567,162 562,177 418,177"/>
+      <polygon fill="var(--logo-f2)" points="438,147 582,147 577,161 433,161"/>
+      <polygon fill="var(--logo-f1)" points="455,132 589,132 584,146 450,146"/>
+    </symbol>
+  </svg>
+
+  <!-- Abertura: só existe com JS; clique ou tecla pula -->
+  <div class="abertura" aria-hidden="true">
+    <div class="ab-camada ab-red"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="ab-camada ab-preto"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="ab-meio">
+      <svg class="ab-logo" viewBox="40 42 556 538">
+        <path class="ab-v" pathLength="1" d="M48 50h134l131 393 79-247h144L394 572H232z"/>
+        <polygon class="ab-f" points="408,178 552,178 546,195 402,195"/>
+        <polygon class="ab-f" points="423,162 567,162 562,177 418,177"/>
+        <polygon class="ab-f" points="438,147 582,147 577,161 433,161"/>
+        <polygon class="ab-f" points="455,132 589,132 584,146 450,146"/>
+      </svg>
+      <p class="ab-nome"><span>Vinicius Machioni</span></p>
+    </div>
+  </div>
+
+  <div class="progresso" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor-rotulo"></span></div>
+  <a class="lateral" href="mailto:machioni.dev@gmail.com" aria-hidden="true" tabindex="-1">machioni.dev@gmail.com</a>
+
+  <header class="topo">
+    <a class="marca" href="#inicio" aria-label="Vinicius Machioni, voltar ao início">
+      <svg class="marca-v" aria-hidden="true"><use href="#logo"/></svg>
+      <span class="marca-nome">Vinicius Machioni</span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="#projetos"><span data-n="01">Projetos</span></a></li>
+        <li><a href="#sobre"><span data-n="02">Sobre</span></a></li>
+        <li><a href="#contato"><span data-n="03">Contato</span></a></li>
+      </ul>
+    </nav>
+    <div class="topo-acoes">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" aria-pressed="true">PT</button>
+        <button type="button" aria-pressed="false" aria-disabled="true" title="No protótipo, só PT">EN</button>
+      </div>
+      <a class="botao botao-pequeno magnetico" href="../public/CV-Vinicius-Machioni-PT.pdf" download>
+        Currículo <span aria-hidden="true">↓</span><span class="sr"> em PDF</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="nome">
+      <div class="grade" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="hero-topo">
+        <p class="olho bloco" data-medida="eyebrow">Front-end engineer · React, Next.js e TypeScript</p>
+        <p class="status bloco" data-medida="status"><i aria-hidden="true"></i>Disponível para vagas remotas</p>
+      </div>
+
+      <h1 id="nome" class="nome bloco" data-medida="h1">
+        <span class="linha"><span class="ln">Vinicius</span></span>
+        <span class="linha"><span class="ln">Machioni</span></span>
+      </h1>
+
+      <div class="hero-pe">
+        <div class="hero-texto">
+          <p class="intro bloco" data-medida="p">
+            Construo interfaces <span class="destaque">rápidas</span> e <span class="destaque">acessíveis</span>, e desço até a API, o banco e o deploy quando a funcionalidade pede.
+          </p>
+          <div class="ctas bloco" data-medida="actions">
+            <a class="botao magnetico" href="#projetos" data-cursor="Ver">Ver projetos</a>
+            <a class="botao botao-linha magnetico" href="../public/CV-Vinicius-Machioni-PT.pdf" download>
+              Baixar currículo <span class="sr">em PDF</span><span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+        <figure class="retrato bloco" data-medida="img 4:5">
+          <span class="mira mira-a" aria-hidden="true"></span><span class="mira mira-b" aria-hidden="true"></span>
+          <span class="mira mira-c" aria-hidden="true"></span><span class="mira mira-d" aria-hidden="true"></span>
+          <div class="retrato-janela"><img src="../public/vinicius-machioni.jpg" width="640" height="800" alt="Vinicius Machioni, de camisa branca, olhando para a câmera"></div>
+        </figure>
+        <p class="rolar" aria-hidden="true"><span>Role</span><i></i></p>
+      </div>
+    </section>
+
+    <!-- FAIXAS: andam com a rolagem (nada se mexe sozinho) -->
+    <div class="faixas" aria-hidden="true">
+      <div class="faixa faixa-red"><div class="faixa-trilho">
+        <span>Performance</span><b>✦</b><span>Acessibilidade</span><b>✦</b><span>React</span><b>✦</b><span>Next.js</span><b>✦</b><span>TypeScript</span><b>✦</b>
+        <span>Performance</span><b>✦</b><span>Acessibilidade</span><b>✦</b><span>React</span><b>✦</b><span>Next.js</span><b>✦</b><span>TypeScript</span><b>✦</b>
+      </div></div>
+      <div class="faixa faixa-preta"><div class="faixa-trilho">
+        <span>LCP &lt; 2 s</span><b>✦</b><span>WCAG 2.1</span><b>✦</b><span>Node.js</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>Playwright</span><b>✦</b>
+        <span>LCP &lt; 2 s</span><b>✦</b><span>WCAG 2.1</span><b>✦</b><span>Node.js</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>Playwright</span><b>✦</b>
+      </div></div>
+    </div>
+
+    <!-- MANIFESTO: acende palavra por palavra com a rolagem -->
+    <section class="manifesto" aria-label="Como eu trabalho">
+      <p class="anot" aria-hidden="true">Como eu trabalho</p>
+      <p class="manifesto-texto">
+        Front-end que não para na borda. Eu cuido do <span class="destaque">milissegundo</span> que a página leva para aparecer, de quem navega
+        <span class="destaque">sem mouse</span> e do código que outra pessoa vai manter depois de mim. Interface que exclui usuário é interface quebrada.
+      </p>
+    </section>
+
+    <!-- PROJETOS: no desktop, os 3 casos passam na horizontal com a rolagem -->
+    <section class="projetos" id="projetos" aria-labelledby="projetos-titulo">
+      <header class="secao-cab">
+        <p class="anot" aria-hidden="true">01 / Projetos</p>
+        <h2 id="projetos-titulo" class="titulo">Três estudos de caso</h2>
+        <p class="anot casos-dica" aria-hidden="true">continue rolando →</p>
+      </header>
+
+      <div class="casos">
+        <div class="casos-barra" aria-hidden="true"><i></i></div>
+        <div class="casos-trilho">
+
+          <!-- 01 PUC -->
+          <article class="caso" aria-labelledby="c1">
+            <span class="caso-num" aria-hidden="true">01</span>
+            <div class="caso-texto">
+              <p class="caso-n">01 · Portal institucional</p>
+              <h3 id="c1">PUC Minas Poços</h3>
+              <p>Reestruturação do portal da universidade, hoje no ar e em uso por alunos, professores e candidatos. Com lazy loading e uma nova estratégia de renderização, o LCP das páginas principais caiu para <strong>menos de 2 s</strong>, sobre uma base de componentes que o time adotou.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>React</li><li>TypeScript</li><li>Tailwind</li><li>GitLab CI/CD</li></ul>
+              <a class="link" href="https://www.pucpcaldas.br" target="_blank" rel="noopener" data-cursor="Abrir">Ver o site<span class="sr"> da PUC Minas Poços (abre em nova aba)</span> <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="palco demo-lcp" data-demo="lcp">
+              <figcaption class="sr">O portal da PUC Minas Poços carrega enquanto o LCP cai de 9 segundos para menos de 2.</figcaption>
+              <button class="repetir" type="button">Repetir<span class="sr"> a demonstração</span></button>
+              <div class="demo-corpo" aria-hidden="true">
+                <div class="navegador">
+                  <div class="nav-mock"><i></i><i></i><i></i><b>pucpcaldas.br</b></div>
+                  <div class="tela-site">
+                    <img src="img/puc-site.jpg" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+                    <span class="esq" style="top:0;height:7.5%"></span>
+                    <span class="esq" style="top:7.5%;height:16%"></span>
+                    <span class="esq esq-lcp" style="top:23.5%;height:47.8%"></span>
+                    <span class="esq" style="top:71.3%;height:28.7%"></span>
+                    <span class="lcp-alvo" style="top:23.5%;height:47.8%"><b>elemento LCP</b></span>
+                  </div>
+                </div>
+                <div class="lcp-medidor">
+                  <span class="anot">LCP</span>
+                  <output class="lcp-num ok">&lt; 2 s</output>
+                  <div class="lcp-trilho"><div class="lcp-barra ok" style="transform:scaleX(.22)"></div><span class="lcp-meta">meta 2,5 s</span></div>
+                </div>
+              </div>
+            </figure>
+          </article>
+
+          <!-- 02 CERTEON -->
+          <article class="caso" aria-labelledby="c2">
+            <span class="caso-num" aria-hidden="true">02</span>
+            <div class="caso-texto">
+              <p class="caso-n">02 · Produto próprio</p>
+              <h3 id="c2">Certeon</h3>
+              <p>Banco de questões para provas de residência médica. Ingere provas em PDF, estuda com repetição espaçada e avisa quando a conduta cobrada na prova já mudou numa diretriz mais nova.</p>
+              <dl class="numeros">
+                <div><dt>questões no acervo</dt><dd data-conta="20319">20.319</dd></div>
+                <div><dt>diretrizes monitoradas</dt><dd data-conta="621">621</dd></div>
+                <div><dt>especialidades</dt><dd data-conta="32">32</dd></div>
+                <div><dt>temas</dt><dd data-conta="397">397</dd></div>
+              </dl>
+              <a class="link" href="https://certeon.com.br" target="_blank" rel="noopener" data-cursor="Abrir">Ver o site<span class="sr"> do Certeon (abre em nova aba)</span> <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="palco demo-questao" data-demo="questao">
+              <figcaption class="sr">Demonstração: uma questão é respondida, corrigida, e aparece o aviso de que a diretriz mudou.</figcaption>
+              <button class="repetir" type="button">Repetir<span class="sr"> a demonstração</span></button>
+              <div class="demo-corpo" aria-hidden="true">
+                <div class="q-cartao">
+                  <p class="q-meta"><span>Questão 42</span><span>Prova de 2019</span></p>
+                  <div class="q-enunciado"><i></i><i></i><i style="width:62%"></i></div>
+                  <ol class="q-alts">
+                    <li data-l="A"><i style="width:70%"></i></li>
+                    <li data-l="B" class="q-certa certa"><i style="width:84%"></i></li>
+                    <li data-l="C" class="q-marcada errada"><i style="width:58%"></i></li>
+                    <li data-l="D"><i style="width:76%"></i></li>
+                  </ol>
+                  <p class="q-aviso"><b>Diretriz atualizada</b><span>A conduta cobrada nesta prova mudou em 2024.</span></p>
+                </div>
+              </div>
+            </figure>
+          </article>
+
+          <!-- 03 ALLY-AI -->
+          <article class="caso" aria-labelledby="c3">
+            <span class="caso-num" aria-hidden="true">03</span>
+            <div class="caso-texto">
+              <p class="caso-n">03 · SaaS de acessibilidade</p>
+              <h3 id="c3">Ally-AI</h3>
+              <p>Um motor sobre Chrome headless, com Puppeteer e axe-core, aponta falhas de contraste, ARIA e foco de teclado (WCAG 2.1). Depois o Gemini transforma cada violação numa correção de código concreta. Rodei no meu portfólio antigo: <strong>90 elementos</strong> com contraste abaixo do mínimo, todos por causa do roxo.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>Next.js</li><li>Node.js</li><li>Puppeteer</li><li>Gemini API</li></ul>
+              <a class="link" href="https://github.com/viniciusmachioni/ally-ai" target="_blank" rel="noopener" data-cursor="Código">Ver o código<span class="sr"> do Ally-AI no GitHub (abre em nova aba)</span> <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="palco demo-ally" data-demo="ally">
+              <figcaption class="sr">Auditoria real do meu portfólio antigo feita pelo Ally-AI: 90 elementos com contraste abaixo de 4,5 para 1. O botão roxo, com 4,23 para 1, recebe a correção sugerida pelo Gemini e passa a 7 para 1.</figcaption>
+              <button class="repetir" type="button">Repetir<span class="sr"> a demonstração</span></button>
+              <div class="demo-corpo" aria-hidden="true">
+                <div class="navegador">
+                  <div class="nav-mock"><i></i><i></i><i></i><b>machioni.dev.br · versão antiga</b></div>
+                  <div class="tela-site tela-ally">
+                    <img src="img/portfolio-antigo.jpg" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+                    <span class="varredura"></span>
+                    <span class="alvo-c" style="left:74.99%;top:3.25%;width:4.42%;height:3.5%;--r:4px"><i class="remendo" style="font-size:.94cqw;font-weight:700">PT-BR</i></span>
+                    <span class="alvo-c" style="left:85.17%;top:2.5%;width:8.58%;height:5%;--r:6px"><i class="remendo" style="font-size:1.09cqw;font-weight:500">Currículo</i></span>
+                    <span class="alvo-c" style="left:6.25%;top:74.97%;width:15.47%;height:7.25%;--r:8px"><i class="remendo" style="font-size:1.25cqw;font-weight:700">↓&nbsp; Download CV</i></span>
+                    <div class="a-painel">
+                      <p class="a-cont"><b class="a-num">90</b> elementos<span>color-contrast · serious</span></p>
+                      <p class="a-selo"><b class="a-ruim">#fff em #8b5cf6 · 4,23:1</b><b class="a-bom">#fff em #0056b3 · 7,0:1 · AA</b></p>
+                      <pre class="a-diff"><code><span class="d-menos">- background: #8b5cf6;</span><span class="d-mais">+ background: #0056b3;</span></code></pre>
+                      <p class="a-fonte">Correção sugerida pelo Gemini · prioridade alta</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </figure>
+          </article>
+        </div>
+      </div>
+
+      <!-- OUTROS: imagem do projeto segue o cursor -->
+      <div class="outros">
+        <p class="anot" aria-hidden="true">Outros projetos</p>
+        <ul class="lista">
+          <li data-img="0">
+            <span class="l-n">04</span>
+            <span class="l-t">Flowboard</span>
+            <span class="l-d">Board colaborativo com sincronização via WebSocket e testes Playwright com duas sessões ao mesmo tempo.</span>
+            <a class="link" href="https://github.com/viniciusmachioni/flowboard" target="_blank" rel="noopener" data-cursor="Código">Código<span class="sr"> do Flowboard (abre em nova aba)</span> <span aria-hidden="true">↗</span></a>
+          </li>
+          <li data-img="1">
+            <span class="l-n">05</span>
+            <span class="l-t">Slotly</span>
+            <span class="l-d">Motor de agendamento que calcula a disponibilidade no servidor e impede reserva dupla em tempo real.</span>
+            <a class="link" href="https://github.com/viniciusmachioni/slotly" target="_blank" rel="noopener" data-cursor="Código">Código<span class="sr"> do Slotly (abre em nova aba)</span> <span aria-hidden="true">↗</span></a>
+          </li>
+          <li data-img="2">
+            <span class="l-n">06</span>
+            <span class="l-t">Viaja + Com Chris</span>
+            <span class="l-d">CRM em produção para uma agência de viagens: leads, status e painel de métricas.</span>
+            <a class="link" href="https://viajamaiscomchris.com.br" target="_blank" rel="noopener" data-cursor="Abrir">Site<span class="sr"> da Viaja + Com Chris (abre em nova aba)</span> <span aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
+        <div class="previa" aria-hidden="true">
+          <img src="../public/projetos/flowboard.webp" alt="" width="1918" height="941" loading="lazy">
+          <img src="../public/projetos/slotly.webp" alt="" width="1580" height="738" loading="lazy">
+          <img src="../public/projetos/viaja-chris.webp" alt="" width="1284" height="846" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="secao sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <p class="sobre-fantasma" aria-hidden="true">Sobre</p>
+      <header class="secao-cab">
+        <p class="anot" aria-hidden="true">02 / Sobre</p>
+        <h2 id="sobre-titulo" class="titulo">Desde 2023 em produção, <span class="destaque">do pixel ao deploy</span></h2>
+      </header>
+      <div class="sobre-grade">
+        <div class="sobre-texto" data-reveal>
+          <p>Construo aplicações web em produção desde 2023 com React, Next.js e TypeScript, com foco em performance, acessibilidade e código que outra pessoa consegue manter depois de mim.</p>
+          <p>Hoje faço o front-end React do IAtrix, uma plataforma SaaS de gestão integrada a um back-end em C# e .NET. Antes, liderei a reestruturação do portal da PUC Minas Poços de Caldas.</p>
+          <p>Quando a interface precisa de uma API, de tempo real ou de um modelo de dados que faça sentido, eu construo. Foi assim que nasceram o Ally-AI e o Certeon.</p>
+        </div>
+        <dl class="ficha">
+          <div data-reveal><dt>Função</dt><dd>Front-end engineer</dd></div>
+          <div data-reveal><dt>Agora</dt><dd>Front-end React do IAtrix</dd></div>
+          <div data-reveal><dt>Formação</dt><dd>Ciência da Computação, PUC Minas. Pós em Arquitetura de Software, Ciência de Dados e Cybersecurity, em andamento</dd></div>
+          <div data-reveal><dt>Idiomas</dt><dd>Português nativo, inglês avançado</dd></div>
+          <div data-reveal><dt>Disponível</dt><dd>Vagas 100% remotas: CLT, PJ ou contractor</dd></div>
+        </dl>
+      </div>
+      <div class="stack">
+        <p class="anot" aria-hidden="true">Stack</p>
+        <ul class="tags tags-grande" aria-label="Tecnologias principais">
+          <li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>Node.js</li><li>Fastify</li><li>PostgreSQL</li><li>Prisma</li><li>C# / .NET</li><li>Playwright</li><li>Vitest</li><li>axe-core</li><li>Docker</li><li>GitHub Actions</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato" aria-labelledby="contato-titulo">
+      <div class="contato-dentro">
+        <p class="anot" aria-hidden="true">03 / Contato</p>
+        <h2 id="contato-titulo" class="titulo">Tem uma vaga ou um projeto? <span class="destaque">Vamos conversar.</span></h2>
+        <a class="email" href="mailto:machioni.dev@gmail.com" data-cursor="Escrever">machioni.dev@gmail.com</a>
+        <ul class="contato-links">
+          <li><a class="botao botao-claro magnetico" href="https://wa.me/5535998104311?text=Ol%C3%A1%2C%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar" target="_blank" rel="noopener">WhatsApp<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a class="botao botao-claro-linha magnetico" href="https://linkedin.com/in/viniciusmachioni" target="_blank" rel="noopener">LinkedIn<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a class="botao botao-claro-linha magnetico" href="https://github.com/viniciusmachioni" target="_blank" rel="noopener">GitHub<span class="sr"> (abre em nova aba)</span></a></li>
+          <li><a class="botao botao-claro-linha magnetico" href="../public/CV-Vinicius-Machioni-PT.pdf" download>Currículo <span class="sr">em PDF</span><span aria-hidden="true">↓</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-linha">
+      <svg class="marca-v" aria-hidden="true"><use href="#logo"/></svg>
+      <p>© 2026 Vinicius Machioni</p>
+      <p class="anot">Respeita movimento reduzido · feito à mão</p>
+      <a class="link" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </div>
+    <p class="rodape-nome" aria-hidden="true"><span class="ln">Machioni</span></p>
+  </footer>
+</body>
+</html>

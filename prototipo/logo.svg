@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 42 556 538" role="img" aria-label="Logo Vinicius Machioni">
+  <!-- Redesenho vetorial do public/logo.png. Cores em variáveis CSS: --logo-v e --logo-f1..f4 -->
+  <path fill="var(--logo-v, #16151a)" d="M48 50h134l131 393 79-247h144L394 572H232z" transform="translate(0 0)"/>
+  <polygon fill="var(--logo-f4, #c8381c)" points="408,178 552,178 546,195 402,195"/>
+  <polygon fill="var(--logo-f3, #dc4524)" points="423,162 567,162 562,177 418,177"/>
+  <polygon fill="var(--logo-f2, #ea5d3a)" points="438,147 582,147 577,161 433,161"/>
+  <polygon fill="var(--logo-f1, #f37d5c)" points="455,132 589,132 584,146 450,146"/>
+</svg>

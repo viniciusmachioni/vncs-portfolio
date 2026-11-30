@@ -69,7 +69,7 @@ export const projects: Project[] = [
   },
   {
     id: 6,
-    title: "Viaja + Chris Dashboard",
+    title: "Viaja + Com Chris",
     description: {
       pt: "CRM em produção para agência de viagens, construído e entregue para cliente pagante: gestão de leads, controle de status e painel de métricas.",
       en: "Production CRM for a travel agency, built and delivered for a paying client: lead management, status tracking, and a metrics dashboard.",

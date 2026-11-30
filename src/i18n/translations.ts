@@ -1,271 +1,225 @@
 import type { Lang } from "@/i18n/LanguageContext";
 
-export interface NavLink {
-  href: string;
-  label: string;
+/**
+ * Textos do site em PT e EN. Marcação mínima dentro das strings, renderizada por `rico()`:
+ * `*palavra*` vira destaque em vermelho e `**palavra**` vira <strong>.
+ */
+export interface Caso {
+  n: string;
+  titulo: string;
+  texto: string;
+  link: string;
+  linkSr: string;
+  figcaption: string;
 }
 
 export interface Dictionary {
-  skipLink: string;
-  languageToggle: {
-    groupLabel: string;
-  };
+  skip: string;
   nav: {
-    logoAriaLabel: string;
-    navAriaLabel: string;
-    links: NavLink[];
-    cvLabel: string;
-    cvSrSuffix: string;
+    marca: string;
+    rotulo: string;
+    links: { href: string; label: string }[];
+    cv: string;
+    cvSr: string;
   };
-  mobileMenu: {
-    openLabel: string;
-    closeLabel: string;
-    navAriaLabel: string;
-  };
+  idioma: string;
+  cursor: { ver: string; abrir: string; codigo: string; escrever: string };
   hero: {
-    eyebrow: string;
+    olho: string;
+    status: string;
     intro: string;
-    cvLabel: string;
-    cvSrSuffix: string;
-    viewProjects: string;
+    verProjetos: string;
+    baixarCv: string;
+    cvSr: string;
+    fotoAlt: string;
+    rolar: string;
   };
-  about: {
-    heading: string;
-    paragraphs: string[];
-    availability: string;
-    highlights: { title: string; body: string }[];
+  faixas: [string[], string[]];
+  manifesto: { anot: string; texto: string };
+  projetos: {
+    anot: string;
+    titulo: string;
+    dica: string;
+    tecnologias: string;
+    repetir: string;
+    repetirSr: string;
+    casos: [Caso, Caso, Caso];
+    lcp: { alvo: string; meta: string; sep: string };
+    certeon: { numeros: string[]; questao: string; prova: string; aviso: string; avisoTexto: string };
+    ally: { aba: string; elementos: string; fonte: string };
+    outrosAnot: string;
+    outros: { d: string; link: string; sr: string }[];
   };
-  tech: {
-    heading: string;
-    arsenals: { category: string; skills: string[] }[];
+  sobre: {
+    fantasma: string;
+    anot: string;
+    titulo: string;
+    paragrafos: string[];
+    ficha: { dt: string; dd: string }[];
+    stackAnot: string;
+    stackRotulo: string;
   };
-  projects: {
-    heading: string;
-    imageAlt: (title: string) => string;
-    viewWebsite: string;
-    viewWebsiteSrSuffix: (title: string) => string;
-    code: string;
-    codeSrSuffix: (title: string) => string;
-    private: string;
-    privateSrSuffix: string;
+  contato: {
+    anot: string;
+    titulo: string;
+    whatsappMsg: string;
+    novaAba: string;
+    cv: string;
+    cvSr: string;
   };
-  contact: {
-    headingLines: [string, string];
-    availability: string;
-    whatsappMessage: string;
-    whatsappCta: string;
-    whatsappSrSuffix: string;
-    emailCta: string;
-  };
-  footer: {
-    navAriaLabel: string;
-    logoAriaLabel: string;
-  };
+  rodape: { anot: string; topo: string };
   cvPath: string;
   seo: {
     title: string;
     description: string;
     keywords: string[];
     twitterDescription: string;
-    ogLocale: "pt_BR" | "en_US";
   };
 }
 
-const availabilityPt =
-  "Disponível para vagas 100% remotas, em CLT, PJ ou como contractor.";
-const availabilityEn =
-  "Available for fully remote positions, as a full-time employee, contractor, or freelancer.";
-
 export const translations: Record<Lang, Dictionary> = {
   pt: {
-    skipLink: "Pular para o conteúdo",
-    languageToggle: {
-      groupLabel: "Selecionar idioma",
-    },
+    skip: "Pular para o conteúdo",
     nav: {
-      logoAriaLabel: "Vinicius Machioni — ir para o início",
-      navAriaLabel: "Navegação principal",
+      marca: "Vinicius Machioni, voltar ao início",
+      rotulo: "Navegação principal",
       links: [
-        { href: "#about", label: "Sobre" },
-        { href: "#tech", label: "Habilidades" },
-        { href: "#work", label: "Projetos" },
-        { href: "#contact", label: "Contato" },
+        { href: "#projetos", label: "Projetos" },
+        { href: "#sobre", label: "Sobre" },
+        { href: "#contato", label: "Contato" },
       ],
-      cvLabel: "Currículo",
-      cvSrSuffix: " em PDF (abre em nova aba)",
+      cv: "Currículo",
+      cvSr: " em PDF",
     },
-    mobileMenu: {
-      openLabel: "Abrir menu de navegação",
-      closeLabel: "Fechar menu de navegação",
-      navAriaLabel: "Navegação principal",
-    },
+    idioma: "Idioma",
+    cursor: { ver: "Ver", abrir: "Abrir", codigo: "Código", escrever: "Escrever" },
     hero: {
-      eyebrow: "Front-End Engineer",
+      olho: "Front-end engineer · React, Next.js e TypeScript",
+      status: "Disponível para vagas remotas",
       intro:
-        "Construo interfaces de alta performance e acessíveis com React, Next.js e TypeScript — e desço até a API, o banco e o deploy quando a funcionalidade exige.",
-      cvLabel: "Download CV",
-      cvSrSuffix: " em PDF (abre em nova aba)",
-      viewProjects: "Ver Projetos",
+        "Construo interfaces *rápidas* e *acessíveis*, e desço até a API, o banco e o deploy quando a funcionalidade pede.",
+      verProjetos: "Ver projetos",
+      baixarCv: "Baixar currículo",
+      cvSr: " em PDF",
+      fotoAlt: "Vinicius Machioni, de camisa branca, olhando para a câmera",
+      rolar: "Role",
     },
-    about: {
-      heading: "Sobre",
-      paragraphs: [
-        "Sou front-end engineer e construo aplicações web em produção desde 2023 com React, Next.js e TypeScript — com foco em performance, acessibilidade e código que outra pessoa consegue manter depois de mim.",
-        "Hoje construo o front-end React do IAtrix, plataforma SaaS de gestão integrada a um back-end em C# e .NET, e antes liderei a reestruturação do portal institucional da PUC Minas Poços de Caldas, hoje no ar em pucpcaldas.br.",
-        "Não paro na borda do front-end: quando a interface precisa de uma API, de tempo real ou de um modelo de dados que faça sentido, eu construo. É por isso que meus projetos vão de site institucional de universidade a plataforma SaaS com IA e board colaborativo em tempo real.",
-        "Me preocupo com acessibilidade não como checklist de auditoria, mas porque interface que exclui usuário é interface quebrada — foi daí que nasceu o Ally-AI.",
-        "Bacharel em Ciência da Computação pela PUC Minas, cursando pós-graduação em Arquitetura de Software, Ciência de Dados e Cybersecurity. Português nativo e inglês avançado.",
-      ],
-      availability: availabilityPt,
-      highlights: [
-        {
-          title: "Front-end com raiz na stack",
-          body: "React, Next.js e TypeScript no dia a dia — e Node.js/Fastify, C# e .NET, Laravel, PostgreSQL e tempo real via WebSocket quando a interface precisa que o back-end exista.",
-        },
-        {
-          title: "Produção, não protótipo",
-          body: "O IAtrix, o portal institucional da PUC Minas Poços e o CRM da Viaja + Chris estão no ar e em uso hoje.",
-        },
-        {
-          title: "Acessibilidade não é item opcional",
-          body: "WCAG 2.1 com axe-core, ARIA, navegação por teclado, leitores de tela e auditoria de contraste dentro do processo de code review.",
-        },
-        {
-          title: "Performance medida, não sentida",
-          body: "Na PUC Minas, o LCP das páginas principais caiu para menos de 2 segundos com lazy loading, code splitting e revisão da estratégia de renderização.",
-        },
-        {
-          title: "Testes onde o risco justifica",
-          body: "No Flowboard, testes end-to-end com Playwright validam a consistência do estado entre duas sessões editando o mesmo board ao mesmo tempo.",
-        },
-        {
-          title: "IA como ferramenta, não enfeite",
-          body: "Geração de questões no Certeon, conversão de violações de acessibilidade em código no Ally-AI e validação de serviços por foto no IAtrix.",
-        },
-      ],
+    faixas: [
+      ["Performance", "Acessibilidade", "React", "Next.js", "TypeScript"],
+      ["LCP < 2 s", "WCAG 2.1", "Node.js", "PostgreSQL", "Playwright"],
+    ],
+    manifesto: {
+      anot: "Como eu trabalho",
+      texto:
+        "Front-end que não para na borda. Eu cuido do *milissegundo* que a página leva para aparecer, de quem navega *sem mouse* e do código que outra pessoa vai manter depois de mim. Interface que exclui usuário é interface quebrada.",
     },
-    tech: {
-      heading: "Habilidades",
-      arsenals: [
+    projetos: {
+      anot: "01 / Projetos",
+      titulo: "Três estudos de caso",
+      dica: "continue rolando →",
+      tecnologias: "Tecnologias",
+      repetir: "Repetir",
+      repetirSr: " a demonstração",
+      casos: [
         {
-          category: "Front-end",
-          skills: [
-            "REACT",
-            "NEXT.JS",
-            "APP ROUTER",
-            "TYPESCRIPT",
-            "JAVASCRIPT",
-            "TAILWIND",
-            "VUE.JS",
-            "VITE",
-            "ZUSTAND",
-            "RADIX UI",
-            "TANSTACK",
-            "ZOD",
-          ],
+          n: "01 · Portal institucional",
+          titulo: "PUC Minas Poços",
+          texto:
+            "Reestruturação do portal da universidade, hoje no ar e em uso por alunos, professores e candidatos. Com lazy loading e uma nova estratégia de renderização, o LCP das páginas principais caiu para **menos de 2 s**, sobre uma base de componentes que o time adotou.",
+          link: "Ver o site",
+          linkSr: " da PUC Minas Poços (abre em nova aba)",
+          figcaption:
+            "O portal da PUC Minas Poços carrega enquanto o LCP cai de 9 segundos para menos de 2.",
         },
         {
-          category: "Acessibilidade e performance",
-          skills: [
-            "WCAG 2.1",
-            "AXE-CORE",
-            "ARIA",
-            "NAVEGAÇÃO POR TECLADO",
-            "LEITORES DE TELA",
-            "CORE WEB VITALS",
-            "LCP",
-            "CLS",
-            "LAZY LOADING",
-            "CODE SPLITTING",
-          ],
+          n: "02 · Produto próprio",
+          titulo: "Certeon",
+          texto:
+            "Banco de questões para provas de residência médica. Ingere provas em PDF, estuda com repetição espaçada e avisa quando a conduta cobrada na prova já mudou numa diretriz mais nova.",
+          link: "Ver o site",
+          linkSr: " do Certeon (abre em nova aba)",
+          figcaption:
+            "Demonstração: uma questão é respondida, corrigida, e aparece o aviso de que a diretriz mudou.",
         },
         {
-          category: "Back-end e dados",
-          skills: [
-            "NODE.JS",
-            "EXPRESS",
-            "FASTIFY",
-            "API REST",
-            "WEBSOCKETS",
-            "PRISMA",
-            "C# / .NET",
-            "LARAVEL",
-            "RUBY ON RAILS",
-            "POSTGRESQL",
-            "MYSQL",
-            "GRAPHQL",
-          ],
+          n: "03 · SaaS de acessibilidade",
+          titulo: "Ally-AI",
+          texto:
+            "Um motor sobre Chrome headless, com Puppeteer e axe-core, aponta falhas de contraste, ARIA e foco de teclado (WCAG 2.1). Depois o Gemini transforma cada violação numa correção de código concreta. Rodei no meu portfólio antigo: **90 elementos** com contraste abaixo do mínimo, todos por causa do roxo.",
+          link: "Ver o código",
+          linkSr: " do Ally-AI no GitHub (abre em nova aba)",
+          figcaption:
+            "Auditoria real do meu portfólio antigo feita pelo Ally-AI: 90 elementos com contraste abaixo de 4,5 para 1. O botão roxo, com 4,23 para 1, recebe a correção sugerida pelo Gemini e passa a 7 para 1.",
+        },
+      ],
+      lcp: { alvo: "elemento LCP", meta: "meta 2,5 s", sep: "," },
+      certeon: {
+        numeros: ["questões no acervo", "diretrizes monitoradas", "especialidades", "temas"],
+        questao: "Questão 42",
+        prova: "Prova de 2019",
+        aviso: "Diretriz atualizada",
+        avisoTexto: "A conduta cobrada nesta prova mudou em 2024.",
+      },
+      ally: {
+        aba: "machioni.dev.br · versão antiga",
+        elementos: "elementos",
+        fonte: "Correção sugerida pelo Gemini · prioridade alta",
+      },
+      outrosAnot: "Outros projetos",
+      outros: [
+        {
+          d: "Board colaborativo com sincronização via WebSocket e testes Playwright com duas sessões ao mesmo tempo.",
+          link: "Código",
+          sr: " do Flowboard (abre em nova aba)",
         },
         {
-          category: "Testes e qualidade",
-          skills: [
-            "PLAYWRIGHT",
-            "VITEST",
-            "REACT TESTING LIBRARY",
-            "END-TO-END",
-            "CODE REVIEW",
-            "CLEAN CODE",
-            "SOLID",
-          ],
+          d: "Motor de agendamento que calcula a disponibilidade no servidor e impede reserva dupla em tempo real.",
+          link: "Código",
+          sr: " do Slotly (abre em nova aba)",
         },
         {
-          category: "DevOps e ferramentas",
-          skills: [
-            "DOCKER",
-            "DOCKER COMPOSE",
-            "GIT",
-            "GITHUB ACTIONS",
-            "GITLAB CI/CD",
-            "AWS",
-            "GOOGLE CLOUD",
-            "AZURE",
-            "TURBOREPO",
-            "PNPM",
-          ],
-        },
-        {
-          category: "Integrações e IA",
-          skills: [
-            "GEMINI API",
-            "CLAUDE CODE",
-            "MCP",
-            "PUPPETEER",
-            "STRIPE",
-            "WHATSAPP BUSINESS API",
-            "INSTAGRAM API",
-            "OAUTH 2.0",
-            "FIREBASE",
-          ],
+          d: "CRM em produção para uma agência de viagens: leads, status e painel de métricas.",
+          link: "Site",
+          sr: " da Viaja + Com Chris (abre em nova aba)",
         },
       ],
     },
-    projects: {
-      heading: "Projetos",
-      imageAlt: (title) => `Interface do projeto ${title}`,
-      viewWebsite: "Ver Website",
-      viewWebsiteSrSuffix: (title) => `do projeto ${title} (abre em nova aba)`,
-      code: "Código",
-      codeSrSuffix: (title) => `do projeto ${title} no GitHub (abre em nova aba)`,
-      private: "PRIVADO",
-      privateSrSuffix: "— o repositório deste projeto não é público",
+    sobre: {
+      fantasma: "Sobre",
+      anot: "02 / Sobre",
+      titulo: "Desde 2023 em produção, *do pixel ao deploy*",
+      paragrafos: [
+        "Construo aplicações web em produção desde 2023 com React, Next.js e TypeScript, com foco em performance, acessibilidade e código que outra pessoa consegue manter depois de mim.",
+        "Hoje faço o front-end React do IAtrix, uma plataforma SaaS de gestão integrada a um back-end em C# e .NET. Antes, liderei a reestruturação do portal da PUC Minas Poços de Caldas.",
+        "Quando a interface precisa de uma API, de tempo real ou de um modelo de dados que faça sentido, eu construo. Foi assim que nasceram o Ally-AI e o Certeon.",
+      ],
+      ficha: [
+        { dt: "Função", dd: "Front-end engineer" },
+        { dt: "Agora", dd: "Front-end React do IAtrix" },
+        {
+          dt: "Formação",
+          dd: "Ciência da Computação, PUC Minas. Pós em Arquitetura de Software, Ciência de Dados e Cybersecurity, em andamento",
+        },
+        { dt: "Idiomas", dd: "Português nativo, inglês avançado" },
+        { dt: "Disponível", dd: "Vagas 100% remotas: CLT, PJ ou contractor" },
+      ],
+      stackAnot: "Stack",
+      stackRotulo: "Tecnologias principais",
     },
-    contact: {
-      headingLines: ["Pronto para construir", "O Futuro?"],
-      availability: availabilityPt,
-      whatsappMessage: "Olá, vim pelo seu website e gostaria de conversar",
-      whatsappCta: "Vamos conversar!",
-      whatsappSrSuffix: " pelo WhatsApp (abre em nova aba)",
-      emailCta: "Enviar email",
+    contato: {
+      anot: "03 / Contato",
+      titulo: "Tem uma vaga ou um projeto? *Vamos conversar.*",
+      whatsappMsg: "Olá, vim pelo seu site e gostaria de conversar",
+      novaAba: " (abre em nova aba)",
+      cv: "Currículo",
+      cvSr: " em PDF",
     },
-    footer: {
-      navAriaLabel: "Redes e contato",
-      logoAriaLabel: "Vinicius Machioni — ir para o início",
-    },
+    rodape: { anot: "Respeita movimento reduzido · feito à mão", topo: "Voltar ao topo" },
     cvPath: "/CV-Vinicius-Machioni-PT.pdf",
     seo: {
       title: "Vinicius Machioni | Front-End Engineer",
       description:
-        "Front-End Engineer com React, Next.js e TypeScript desde 2023, focado em acessibilidade WCAG 2.1 e Core Web Vitals — e full-stack quando a funcionalidade exige.",
+        "Front-End Engineer com React, Next.js e TypeScript desde 2023, focado em acessibilidade WCAG 2.1 e Core Web Vitals, e full-stack quando a funcionalidade exige.",
       keywords: [
         "Front-End Engineer",
         "Desenvolvedor Front-End",
@@ -282,198 +236,150 @@ export const translations: Record<Lang, Dictionary> = {
       ],
       twitterDescription:
         "Front-End Engineer com React, Next.js e TypeScript, focado em acessibilidade WCAG 2.1 e performance com Core Web Vitals.",
-      ogLocale: "pt_BR",
     },
   },
   en: {
-    skipLink: "Skip to content",
-    languageToggle: {
-      groupLabel: "Select language",
-    },
+    skip: "Skip to content",
     nav: {
-      logoAriaLabel: "Vinicius Machioni — go to homepage",
-      navAriaLabel: "Main navigation",
+      marca: "Vinicius Machioni, back to the top",
+      rotulo: "Main navigation",
       links: [
-        { href: "#about", label: "About" },
-        { href: "#tech", label: "Skills" },
-        { href: "#work", label: "Projects" },
-        { href: "#contact", label: "Contact" },
+        { href: "#projetos", label: "Projects" },
+        { href: "#sobre", label: "About" },
+        { href: "#contato", label: "Contact" },
       ],
-      cvLabel: "Resume",
-      cvSrSuffix: " (PDF, opens in a new tab)",
+      cv: "Résumé",
+      cvSr: " (PDF)",
     },
-    mobileMenu: {
-      openLabel: "Open navigation menu",
-      closeLabel: "Close navigation menu",
-      navAriaLabel: "Main navigation",
-    },
+    idioma: "Language",
+    cursor: { ver: "View", abrir: "Open", codigo: "Code", escrever: "Write" },
     hero: {
-      eyebrow: "Front-End Engineer",
+      olho: "Front-end engineer · React, Next.js and TypeScript",
+      status: "Open to remote roles",
       intro:
-        "I build high-performance, accessible interfaces with React, Next.js, and TypeScript — and go down to the API, the database, and deployment whenever the functionality demands it.",
-      cvLabel: "Download CV",
-      cvSrSuffix: " (PDF, opens in a new tab)",
-      viewProjects: "View Projects",
+        "I build *fast*, *accessible* interfaces, and go down to the API, the database and the deploy when the feature calls for it.",
+      verProjetos: "See projects",
+      baixarCv: "Download résumé",
+      cvSr: " (PDF)",
+      fotoAlt: "Vinicius Machioni, in a white shirt, looking at the camera",
+      rolar: "Scroll",
     },
-    about: {
-      heading: "About",
-      paragraphs: [
-        "I'm a front-end engineer who has been building production web applications since 2023 with React, Next.js, and TypeScript — focused on performance, accessibility, and code someone else can maintain after me.",
-        "Today I build the React front-end for IAtrix, a management SaaS platform integrated with a C# and .NET back-end, and before that I led the rebuild of PUC Minas Poços de Caldas' institutional portal, now live at pucpcaldas.br.",
-        "I don't stop at the front-end edge: when the interface needs an API, real-time updates, or a data model that makes sense, I build it. That's why my projects range from a university's institutional site to an AI-powered SaaS platform and a real-time collaborative board.",
-        "Accessibility matters to me not as an audit checklist, but because an interface that excludes users is a broken interface — that's where Ally-AI came from.",
-        "Bachelor's in Computer Science from PUC Minas, currently pursuing a postgraduate degree in Software Architecture, Data Science, and Cybersecurity. Native Portuguese speaker, advanced English.",
-      ],
-      availability: availabilityEn,
-      highlights: [
-        {
-          title: "Front-end rooted in the full stack",
-          body: "React, Next.js, and TypeScript day to day — plus Node.js/Fastify, C# and .NET, Laravel, PostgreSQL, and real-time via WebSocket whenever the interface needs the back-end to exist.",
-        },
-        {
-          title: "Production, not prototype",
-          body: "IAtrix, PUC Minas Poços' institutional portal, and the Viaja + Chris CRM are live and in use today.",
-        },
-        {
-          title: "Accessibility isn't optional",
-          body: "WCAG 2.1 with axe-core, ARIA, keyboard navigation, screen readers, and contrast audits built into the code review process.",
-        },
-        {
-          title: "Performance measured, not assumed",
-          body: "At PUC Minas, the LCP of the main pages dropped to under 2 seconds with lazy loading, code splitting, and a rendering strategy overhaul.",
-        },
-        {
-          title: "Tests where the risk justifies it",
-          body: "In Flowboard, end-to-end tests with Playwright validate state consistency between two sessions editing the same board at the same time.",
-        },
-        {
-          title: "AI as a tool, not a gimmick",
-          body: "Question generation in Certeon, turning accessibility violations into code in Ally-AI, and photo-based service validation in IAtrix.",
-        },
-      ],
+    faixas: [
+      ["Performance", "Accessibility", "React", "Next.js", "TypeScript"],
+      ["LCP < 2 s", "WCAG 2.1", "Node.js", "PostgreSQL", "Playwright"],
+    ],
+    manifesto: {
+      anot: "How I work",
+      texto:
+        "Front-end that doesn't stop at the edge. I care about the *millisecond* a page takes to show up, about people who browse *without a mouse*, and about the code someone else will maintain after me. An interface that excludes users is a broken interface.",
     },
-    tech: {
-      heading: "Skills",
-      arsenals: [
+    projetos: {
+      anot: "01 / Projects",
+      titulo: "Three case studies",
+      dica: "keep scrolling →",
+      tecnologias: "Technologies",
+      repetir: "Replay",
+      repetirSr: " the demo",
+      casos: [
         {
-          category: "Front-end",
-          skills: [
-            "REACT",
-            "NEXT.JS",
-            "APP ROUTER",
-            "TYPESCRIPT",
-            "JAVASCRIPT",
-            "TAILWIND",
-            "VUE.JS",
-            "VITE",
-            "ZUSTAND",
-            "RADIX UI",
-            "TANSTACK",
-            "ZOD",
-          ],
+          n: "01 · University portal",
+          titulo: "PUC Minas Poços",
+          texto:
+            "Rebuild of the university's portal, now live and used by students, faculty and applicants. With lazy loading and a new rendering strategy, the main pages' LCP dropped to **under 2 s**, on top of a component base the team adopted.",
+          link: "Visit the site",
+          linkSr: " of PUC Minas Poços (opens in a new tab)",
+          figcaption:
+            "The PUC Minas Poços portal loads while the LCP drops from 9 seconds to under 2.",
         },
         {
-          category: "Accessibility & performance",
-          skills: [
-            "WCAG 2.1",
-            "AXE-CORE",
-            "ARIA",
-            "KEYBOARD NAVIGATION",
-            "SCREEN READERS",
-            "CORE WEB VITALS",
-            "LCP",
-            "CLS",
-            "LAZY LOADING",
-            "CODE SPLITTING",
-          ],
+          n: "02 · My own product",
+          titulo: "Certeon",
+          texto:
+            "Question bank for medical residency exams. It ingests exams from PDF, schedules study with spaced repetition and warns you when the answer an exam expects has changed in a newer guideline.",
+          link: "Visit the site",
+          linkSr: " of Certeon (opens in a new tab)",
+          figcaption:
+            "Demo: a question is answered and graded, then a notice shows that the guideline has changed.",
         },
         {
-          category: "Back-end & data",
-          skills: [
-            "NODE.JS",
-            "EXPRESS",
-            "FASTIFY",
-            "REST API",
-            "WEBSOCKETS",
-            "PRISMA",
-            "C# / .NET",
-            "LARAVEL",
-            "RUBY ON RAILS",
-            "POSTGRESQL",
-            "MYSQL",
-            "GRAPHQL",
-          ],
+          n: "03 · Accessibility SaaS",
+          titulo: "Ally-AI",
+          texto:
+            "An engine on headless Chrome, with Puppeteer and axe-core, flags contrast, ARIA and keyboard focus failures (WCAG 2.1). Then Gemini turns each violation into a concrete code fix. I ran it on my old portfolio: **90 elements** below the minimum contrast, all because of the purple.",
+          link: "See the code",
+          linkSr: " of Ally-AI on GitHub (opens in a new tab)",
+          figcaption:
+            "A real Ally-AI audit of my old portfolio: 90 elements below 4.5 to 1 contrast. The purple button, at 4.23 to 1, gets the fix Gemini suggested and reaches 7 to 1.",
+        },
+      ],
+      lcp: { alvo: "LCP element", meta: "target 2.5 s", sep: "." },
+      certeon: {
+        numeros: ["questions in the bank", "guidelines tracked", "specialties", "topics"],
+        questao: "Question 42",
+        prova: "2019 exam",
+        aviso: "Guideline updated",
+        avisoTexto: "The answer this exam expects changed in 2024.",
+      },
+      ally: {
+        aba: "machioni.dev.br · old version",
+        elementos: "elements",
+        fonte: "Fix suggested by Gemini · high priority",
+      },
+      outrosAnot: "Other projects",
+      outros: [
+        {
+          d: "Collaborative board synced over WebSocket, with Playwright tests running two sessions at once.",
+          link: "Code",
+          sr: " of Flowboard (opens in a new tab)",
         },
         {
-          category: "Testing & quality",
-          skills: [
-            "PLAYWRIGHT",
-            "VITEST",
-            "REACT TESTING LIBRARY",
-            "END-TO-END",
-            "CODE REVIEW",
-            "CLEAN CODE",
-            "SOLID",
-          ],
+          d: "Scheduling engine that computes availability on the server and blocks double booking in real time.",
+          link: "Code",
+          sr: " of Slotly (opens in a new tab)",
         },
         {
-          category: "DevOps & tooling",
-          skills: [
-            "DOCKER",
-            "DOCKER COMPOSE",
-            "GIT",
-            "GITHUB ACTIONS",
-            "GITLAB CI/CD",
-            "AWS",
-            "GOOGLE CLOUD",
-            "AZURE",
-            "TURBOREPO",
-            "PNPM",
-          ],
-        },
-        {
-          category: "Integrations & AI",
-          skills: [
-            "GEMINI API",
-            "CLAUDE CODE",
-            "MCP",
-            "PUPPETEER",
-            "STRIPE",
-            "WHATSAPP BUSINESS API",
-            "INSTAGRAM API",
-            "OAUTH 2.0",
-            "FIREBASE",
-          ],
+          d: "Production CRM for a travel agency: leads, status tracking and a metrics dashboard.",
+          link: "Site",
+          sr: " of Viaja + Com Chris (opens in a new tab)",
         },
       ],
     },
-    projects: {
-      heading: "Projects",
-      imageAlt: (title) => `${title} project interface`,
-      viewWebsite: "View Website",
-      viewWebsiteSrSuffix: (title) => `for ${title} project (opens in a new tab)`,
-      code: "Code",
-      codeSrSuffix: (title) => `for ${title} project on GitHub (opens in a new tab)`,
-      private: "PRIVATE",
-      privateSrSuffix: "— this project's repository is not public",
+    sobre: {
+      fantasma: "About",
+      anot: "02 / About",
+      titulo: "In production since 2023, *from pixel to deploy*",
+      paragrafos: [
+        "I've been building production web apps since 2023 with React, Next.js and TypeScript, focused on performance, accessibility and code someone else can maintain after me.",
+        "Today I build the React front-end of IAtrix, a management SaaS platform backed by C# and .NET. Before that, I led the rebuild of PUC Minas Poços de Caldas' portal.",
+        "When the interface needs an API, real-time updates or a data model that makes sense, I build it. That's how Ally-AI and Certeon came to be.",
+      ],
+      ficha: [
+        { dt: "Role", dd: "Front-end engineer" },
+        { dt: "Now", dd: "React front-end at IAtrix" },
+        {
+          dt: "Education",
+          dd: "B.Sc. in Computer Science, PUC Minas. Postgraduate studies in Software Architecture, Data Science and Cybersecurity, in progress",
+        },
+        { dt: "Languages", dd: "Native Portuguese, advanced English" },
+        { dt: "Available", dd: "Fully remote roles: full-time, contractor or freelance" },
+      ],
+      stackAnot: "Stack",
+      stackRotulo: "Main technologies",
     },
-    contact: {
-      headingLines: ["Ready to build", "The Future?"],
-      availability: availabilityEn,
-      whatsappMessage: "Hi, I found your website and would like to talk",
-      whatsappCta: "Let's talk!",
-      whatsappSrSuffix: " on WhatsApp (opens in a new tab)",
-      emailCta: "Send email",
+    contato: {
+      anot: "03 / Contact",
+      titulo: "Got a role or a project? *Let's talk.*",
+      whatsappMsg: "Hi, I found your website and would like to talk",
+      novaAba: " (opens in a new tab)",
+      cv: "Résumé",
+      cvSr: " (PDF)",
     },
-    footer: {
-      navAriaLabel: "Social links and contact",
-      logoAriaLabel: "Vinicius Machioni — go to homepage",
-    },
+    rodape: { anot: "Respects reduced motion · handmade", topo: "Back to top" },
     cvPath: "/CV-Vinicius-Machioni-EN.pdf",
     seo: {
       title: "Vinicius Machioni | Front-End Engineer",
       description:
-        "Front-End Engineer with React, Next.js, and TypeScript since 2023, focused on WCAG 2.1 accessibility and Core Web Vitals — and full-stack when the feature demands it.",
+        "Front-End Engineer with React, Next.js and TypeScript since 2023, focused on WCAG 2.1 accessibility and Core Web Vitals, and full-stack when the feature demands it.",
       keywords: [
         "Front-End Engineer",
         "Front-End Developer",
@@ -489,8 +395,7 @@ export const translations: Record<Lang, Dictionary> = {
         "Vinicius Machioni",
       ],
       twitterDescription:
-        "Front-End Engineer with React, Next.js, and TypeScript, focused on WCAG 2.1 accessibility and performance with Core Web Vitals.",
-      ogLocale: "en_US",
+        "Front-End Engineer with React, Next.js and TypeScript, focused on WCAG 2.1 accessibility and performance with Core Web Vitals.",
     },
   },
 };

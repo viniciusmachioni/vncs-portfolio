@@ -1,0 +1,3578 @@
+{
+  "url": "https://machioni.dev.br/",
+  "violationCount": 1,
+  "results": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axe-puppeteer",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#ffffff",
+                "bgColor": "#8b5cf6",
+                "contrastRatio": 4.23,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<button type=\"button\" aria-pressed=\"true\" class=\"px-2.5 py-1.5 rounded transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary bg-primary text-text-main\">PT-BR</button>",
+                  "target": [
+                    ".md\\:inline-flex > .px-2\\.5:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.23 (foreground color: #ffffff, background color: #8b5cf6, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<button type=\"button\" aria-pressed=\"true\" class=\"px-2.5 py-1.5 rounded transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary bg-primary text-text-main\">PT-BR</button>",
+          "target": [
+            ".md\\:inline-flex > .px-2\\.5:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.23 (foreground color: #ffffff, background color: #8b5cf6, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#ffffff",
+                "bgColor": "#8b5cf6",
+                "contrastRatio": 4.23,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"/CV-Vinicius-Machion...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"bg-primary text-text...\">",
+                  "target": [
+                    ".px-4"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.23 (foreground color: #ffffff, background color: #8b5cf6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/CV-Vinicius-Machion...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"bg-primary text-text...\">",
+          "target": [
+            ".px-4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.23 (foreground color: #ffffff, background color: #8b5cf6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#ffffff",
+                "bgColor": "#8b5cf6",
+                "contrastRatio": 4.23,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"/CV-Vinicius-Machion...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"bg-primary text-text...\">",
+                  "target": [
+                    ".shadow-\\[0_0_32px_rgba\\(139\\,92\\,246\\,0\\.2\\)\\]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.23 (foreground color: #ffffff, background color: #8b5cf6, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/CV-Vinicius-Machion...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"bg-primary text-text...\">",
+          "target": [
+            ".shadow-\\[0_0_32px_rgba\\(139\\,92\\,246\\,0\\.2\\)\\]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.23 (foreground color: #ffffff, background color: #8b5cf6, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">REACT</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">REACT</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">APP ROUTER</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">APP ROUTER</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TYPESCRIPT</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TYPESCRIPT</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">JAVASCRIPT</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">JAVASCRIPT</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TAILWIND</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TAILWIND</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">VUE.JS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">VUE.JS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">VITE</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">VITE</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">ZUSTAND</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">ZUSTAND</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">RADIX UI</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(10)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">RADIX UI</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(10)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TANSTACK</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(11)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TANSTACK</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(11)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">ZOD</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(12)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">ZOD</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(1) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(12)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">WCAG 2.1</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">WCAG 2.1</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">AXE-CORE</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">AXE-CORE</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">ARIA</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">ARIA</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NAVEGAÇÃO POR TECLADO</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NAVEGAÇÃO POR TECLADO</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LEITORES DE TELA</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LEITORES DE TELA</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CORE WEB VITALS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CORE WEB VITALS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LCP</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LCP</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CLS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CLS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LAZY LOADING</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LAZY LOADING</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CODE SPLITTING</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(10)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CODE SPLITTING</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(2) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(10)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NODE.JS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NODE.JS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">EXPRESS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">EXPRESS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">FASTIFY</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">FASTIFY</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">API REST</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">API REST</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">WEBSOCKETS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">WEBSOCKETS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PRISMA</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PRISMA</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">C# / .NET</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">C# / .NET</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LARAVEL</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LARAVEL</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">RUBY ON RAILS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">RUBY ON RAILS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">POSTGRESQL</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(10)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">POSTGRESQL</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(10)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">MYSQL</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(11)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">MYSQL</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(11)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GRAPHQL</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(12)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GRAPHQL</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(3) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(12)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PLAYWRIGHT</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PLAYWRIGHT</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">VITEST</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">VITEST</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">REACT TESTING LIBRARY</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">REACT TESTING LIBRARY</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">END-TO-END</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">END-TO-END</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CODE REVIEW</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CODE REVIEW</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CLEAN CODE</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CLEAN CODE</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">SOLID</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">SOLID</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(4) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">DOCKER</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">DOCKER</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">DOCKER COMPOSE</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">DOCKER COMPOSE</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GIT</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GIT</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GITHUB ACTIONS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GITHUB ACTIONS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GITLAB CI/CD</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GITLAB CI/CD</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">AWS</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">AWS</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GOOGLE CLOUD</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GOOGLE CLOUD</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">AZURE</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">AZURE</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TURBOREPO</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TURBOREPO</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PNPM</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(10)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PNPM</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(5) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(10)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GEMINI API</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GEMINI API</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CLAUDE CODE</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">CLAUDE CODE</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">MCP</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">MCP</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PUPPETEER</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PUPPETEER</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">STRIPE</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">STRIPE</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(5)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">WHATSAPP BUSINESS API</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">WHATSAPP BUSINESS API</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(6)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">INSTAGRAM API</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">INSTAGRAM API</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(7)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">OAUTH 2.0</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">OAUTH 2.0</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(8)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#161122",
+                "contrastRatio": 4.36,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">FIREBASE</li>",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"p-8 rounded-xl bg-background border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50\">",
+                  "target": [
+                    ".bg-background.group.shadow-lg:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1.5 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">FIREBASE</li>",
+          "target": [
+            ".bg-background.group.shadow-lg:nth-child(6) > .flex-wrap > .py-1\\.5.px-3.bg-primary\\/10:nth-child(9)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #8b5cf6, background color: #161122, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+                  "target": [
+                    "article:nth-child(1) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+          "target": [
+            "article:nth-child(1) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PRISMA</li>",
+                  "target": [
+                    "article:nth-child(1) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PRISMA</li>",
+          "target": [
+            "article:nth-child(1) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">POSTGRESQL</li>",
+                  "target": [
+                    "article:nth-child(1) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">POSTGRESQL</li>",
+          "target": [
+            "article:nth-child(1) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PG-BOSS</li>",
+                  "target": [
+                    "article:nth-child(1) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PG-BOSS</li>",
+          "target": [
+            "article:nth-child(1) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#18181b",
+                "contrastRatio": 4.18,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.18 (foreground color: #8b5cf6, background color: #18181b, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://certeon.com.br\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:scale-110 transition-transform flex items-center gap-2 text-xs font-bold rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary\">",
+          "target": [
+            "a[href$=\"certeon.com.br\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.18 (foreground color: #8b5cf6, background color: #18181b, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+                  "target": [
+                    "article:nth-child(2) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+          "target": [
+            "article:nth-child(2) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NODE.JS</li>",
+                  "target": [
+                    "article:nth-child(2) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NODE.JS</li>",
+          "target": [
+            "article:nth-child(2) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PUPPETEER</li>",
+                  "target": [
+                    "article:nth-child(2) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PUPPETEER</li>",
+          "target": [
+            "article:nth-child(2) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GEMINI API</li>",
+                  "target": [
+                    "article:nth-child(2) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(2)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GEMINI API</li>",
+          "target": [
+            "article:nth-child(2) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+                  "target": [
+                    "article:nth-child(3) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+          "target": [
+            "article:nth-child(3) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">FASTIFY</li>",
+                  "target": [
+                    "article:nth-child(3) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">FASTIFY</li>",
+          "target": [
+            "article:nth-child(3) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">WEBSOCKET</li>",
+                  "target": [
+                    "article:nth-child(3) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">WEBSOCKET</li>",
+          "target": [
+            "article:nth-child(3) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PLAYWRIGHT</li>",
+                  "target": [
+                    "article:nth-child(3) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PLAYWRIGHT</li>",
+          "target": [
+            "article:nth-child(3) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">REACT</li>",
+                  "target": [
+                    "article:nth-child(4) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">REACT</li>",
+          "target": [
+            "article:nth-child(4) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TANSTACK</li>",
+                  "target": [
+                    "article:nth-child(4) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TANSTACK</li>",
+          "target": [
+            "article:nth-child(4) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">ZOD</li>",
+                  "target": [
+                    "article:nth-child(4) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">ZOD</li>",
+          "target": [
+            "article:nth-child(4) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LARAVEL</li>",
+                  "target": [
+                    "article:nth-child(4) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(4)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">LARAVEL</li>",
+          "target": [
+            "article:nth-child(4) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">REACT</li>",
+                  "target": [
+                    "article:nth-child(5) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">REACT</li>",
+          "target": [
+            "article:nth-child(5) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TYPESCRIPT</li>",
+                  "target": [
+                    "article:nth-child(5) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TYPESCRIPT</li>",
+          "target": [
+            "article:nth-child(5) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TAILWIND</li>",
+                  "target": [
+                    "article:nth-child(5) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TAILWIND</li>",
+          "target": [
+            "article:nth-child(5) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GITLAB CI/CD</li>",
+                  "target": [
+                    "article:nth-child(5) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">GITLAB CI/CD</li>",
+          "target": [
+            "article:nth-child(5) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#18181b",
+                "contrastRatio": 4.18,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(5)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.18 (foreground color: #8b5cf6, background color: #18181b, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://www.pucpcaldas.br\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:scale-110 transition-transform flex items-center gap-2 text-xs font-bold rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary\">",
+          "target": [
+            "a[href$=\"www.pucpcaldas.br\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.18 (foreground color: #8b5cf6, background color: #18181b, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+                  "target": [
+                    "article:nth-child(6) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">NEXT.JS</li>",
+          "target": [
+            "article:nth-child(6) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PRISMA</li>",
+                  "target": [
+                    "article:nth-child(6) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">PRISMA</li>",
+          "target": [
+            "article:nth-child(6) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#241f31",
+                "contrastRatio": 3.77,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TAILWIND</li>",
+                  "target": [
+                    "article:nth-child(6) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<li class=\"px-3 py-1 rounded bg-primary/10 border border-primary/30 text-primary text-xs font-bold tracking-wider\">TAILWIND</li>",
+          "target": [
+            "article:nth-child(6) > .flex-1.p-8.flex-col > .content-start.min-h-\\[3\\.75rem\\].flex-wrap > .py-1.px-3.bg-primary\\/10:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.77 (foreground color: #8b5cf6, background color: #241f31, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#8b5cf6",
+                "bgColor": "#18181b",
+                "contrastRatio": 4.18,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<article class=\"rounded-xl bg-surface border border-white/5 hover:border-primary/40 transition-all duration-300 group shadow-lg shadow-black/50 flex flex-col overflow-hidden\">",
+                  "target": [
+                    "article:nth-child(6)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.18 (foreground color: #8b5cf6, background color: #18181b, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://viajamaiscomchris.com.br\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:scale-110 transition-transform flex items-center gap-2 text-xs font-bold rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary\">",
+          "target": [
+            "article:nth-child(6) > .flex-1.p-8.flex-col > .mt-auto.pt-6.border-t > .hover\\:scale-110[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.18 (foreground color: #8b5cf6, background color: #18181b, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#ffffff",
+                "bgColor": "#8b5cf6",
+                "contrastRatio": 4.23,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"https://wa.me/553599...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"bg-primary text-text...\">",
+                  "target": [
+                    ".hover\\:shadow-\\[0_0_40px_rgba\\(139\\,92\\,246\\,0\\.4\\)\\]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 4.23 (foreground color: #ffffff, background color: #8b5cf6, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://wa.me/553599...\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"bg-primary text-text...\">",
+          "target": [
+            ".hover\\:shadow-\\[0_0_40px_rgba\\(139\\,92\\,246\\,0\\.4\\)\\]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.23 (foreground color: #ffffff, background color: #8b5cf6, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+        }
+      ],
+      "aiAnalysis": {
+        "explanation": "O contraste entre a cor de fundo 'primary' e a cor do texto 'text-main' está abaixo da proporção mínima exigida (4.5:1 para texto normal), dificultando a leitura para usuários com baixa visão.",
+        "codeSuggestion": "<button type=\"button\" aria-pressed=\"true\" class=\"px-2.5 py-1.5 rounded transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary\" style=\"background-color: #0056b3; color: #ffffff;\">PT-BR</button>",
+        "priority": "alta"
+      }
+    }
+  ]
+}
