@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Vinicius Machioni | Front-End Engineer",
+    name: "Vinicius Machioni | AI Engineer",
     short_name: "Machioni",
     description:
-      "Portfólio de Vinicius Machioni, front-end engineer com React, Next.js e TypeScript, focado em acessibilidade WCAG 2.1 e performance.",
+      "Portfólio de Vinicius Machioni, AI Engineer: front-end, back-end e IA, com foco em acessibilidade WCAG 2.1 e performance.",
     start_url: "/",
     display: "standalone",
     background_color: "#0a0a0b",

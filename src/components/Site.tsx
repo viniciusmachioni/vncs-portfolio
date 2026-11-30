@@ -17,7 +17,7 @@ function rico(texto: string): ReactNode {
 }
 
 const projeto = (titulo: string) => projects.find((p) => p.title === titulo)!;
-const STACK = ["React", "Next.js", "TypeScript", "Tailwind", "Node.js", "Fastify", "PostgreSQL", "Prisma", "C# / .NET", "Playwright", "Vitest", "axe-core", "Docker", "GitHub Actions"];
+const STACK = ["React", "Next.js", "TypeScript", "Tailwind", "Node.js", "Fastify", "PostgreSQL", "Prisma", "Gemini API", "pg-boss", "C# / .NET", "Playwright", "Vitest", "axe-core", "Docker", "GitHub Actions"];
 const CERTEON = [20319, 621, 32, 397];
 const OUTROS = ["Flowboard", "Slotly", "Viaja + Com Chris"];
 

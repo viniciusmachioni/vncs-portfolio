@@ -94,10 +94,10 @@ export const translations: Record<Lang, Dictionary> = {
     idioma: "Idioma",
     cursor: { ver: "Ver", abrir: "Abrir", codigo: "Código", escrever: "Escrever" },
     hero: {
-      olho: "Front-end engineer · React, Next.js e TypeScript",
+      olho: "AI Engineer · front-end, back-end e IA",
       status: "Disponível para vagas remotas",
       intro:
-        "Construo interfaces *rápidas* e *acessíveis*, e desço até a API, o banco e o deploy quando a funcionalidade pede.",
+        "Construo produtos com IA de ponta a ponta: a interface *rápida* e *acessível*, a API e o banco por trás dela e o modelo que resolve o problema.",
       verProjetos: "Ver projetos",
       baixarCv: "Baixar currículo",
       cvSr: " em PDF",
@@ -105,13 +105,13 @@ export const translations: Record<Lang, Dictionary> = {
       rolar: "Role",
     },
     faixas: [
-      ["Performance", "Acessibilidade", "React", "Next.js", "TypeScript"],
-      ["LCP < 2 s", "WCAG 2.1", "Node.js", "PostgreSQL", "Playwright"],
+      ["IA aplicada", "Front-end", "Back-end", "Performance", "Acessibilidade"],
+      ["LLMs", "React", "Next.js", "Node.js", "PostgreSQL", "WCAG 2.1"],
     ],
     manifesto: {
       anot: "Como eu trabalho",
       texto:
-        "Front-end que não para na borda. Eu cuido do *milissegundo* que a página leva para aparecer, de quem navega *sem mouse* e do código que outra pessoa vai manter depois de mim. Interface que exclui usuário é interface quebrada.",
+        "IA que não para no prompt. Eu cuido do modelo que resolve o problema de verdade, do *milissegundo* que a página leva para aparecer, de quem navega *sem mouse* e do código que outra pessoa vai manter depois de mim. Produto que exclui usuário é produto quebrado.",
     },
     projetos: {
       anot: "01 / Projetos",
@@ -135,14 +135,14 @@ export const translations: Record<Lang, Dictionary> = {
           n: "02 · Produto próprio",
           titulo: "Certeon",
           texto:
-            "Banco de questões para provas de residência médica. Ingere provas em PDF, estuda com repetição espaçada e avisa quando a conduta cobrada na prova já mudou numa diretriz mais nova.",
+            "Banco de questões para provas de residência médica. Ingere provas em PDF, gera questões com IA em segundo plano, organiza o estudo com repetição espaçada e avisa quando a conduta cobrada na prova já mudou numa diretriz mais nova.",
           link: "Ver o site",
           linkSr: " do Certeon (abre em nova aba)",
           figcaption:
             "Demonstração: uma questão é respondida, corrigida, e aparece o aviso de que a diretriz mudou.",
         },
         {
-          n: "03 · SaaS de acessibilidade",
+          n: "03 · Acessibilidade com IA",
           titulo: "Ally-AI",
           texto:
             "Um motor sobre Chrome headless, com Puppeteer e axe-core, aponta falhas de contraste, ARIA e foco de teclado (WCAG 2.1). Depois o Gemini transforma cada violação numa correção de código concreta. Rodei no meu portfólio antigo: **90 elementos** com contraste abaixo do mínimo, todos por causa do roxo.",
@@ -187,14 +187,14 @@ export const translations: Record<Lang, Dictionary> = {
     sobre: {
       fantasma: "Sobre",
       anot: "02 / Sobre",
-      titulo: "Desde 2023 em produção, *do pixel ao deploy*",
+      titulo: "Desde 2023 em produção, *da interface ao modelo*",
       paragrafos: [
-        "Construo aplicações web em produção desde 2023 com React, Next.js e TypeScript, com foco em performance, acessibilidade e código que outra pessoa consegue manter depois de mim.",
+        "Sou AI Engineer e trabalho na pilha inteira: front-end em React e Next.js, back-end em Node.js com PostgreSQL e a camada de IA que liga os dois. Construo aplicações web em produção desde 2023, com foco em performance, acessibilidade e código que outra pessoa consegue manter depois de mim.",
         "Hoje faço o front-end React do IAtrix, uma plataforma SaaS de gestão integrada a um back-end em C# e .NET. Antes, liderei a reestruturação do portal da PUC Minas Poços de Caldas.",
-        "Quando a interface precisa de uma API, de tempo real ou de um modelo de dados que faça sentido, eu construo. Foi assim que nasceram o Ally-AI e o Certeon.",
+        "Nos meus produtos, a IA faz parte do trabalho, não da vitrine: no Ally-AI, o Gemini transforma cada falha de acessibilidade numa correção de código; no Certeon, questões são geradas por IA numa fila em segundo plano.",
       ],
       ficha: [
-        { dt: "Função", dd: "Front-end engineer" },
+        { dt: "Função", dd: "AI Engineer: front-end, back-end e IA" },
         { dt: "Agora", dd: "Front-end React do IAtrix" },
         {
           dt: "Formação",
@@ -217,11 +217,13 @@ export const translations: Record<Lang, Dictionary> = {
     rodape: { anot: "Respeita movimento reduzido · feito à mão", topo: "Voltar ao topo" },
     cvPath: "/CV-Vinicius-Machioni-PT.pdf",
     seo: {
-      title: "Vinicius Machioni | Front-End Engineer",
+      title: "Vinicius Machioni | AI Engineer",
       description:
-        "Front-End Engineer com React, Next.js e TypeScript desde 2023, focado em acessibilidade WCAG 2.1 e Core Web Vitals, e full-stack quando a funcionalidade exige.",
+        "AI Engineer que constrói produtos com IA de ponta a ponta: front-end em React e Next.js, back-end em Node.js e PostgreSQL e integração com LLMs, com foco em acessibilidade WCAG 2.1 e performance.",
       keywords: [
-        "Front-End Engineer",
+        "AI Engineer",
+        "Engenheiro de IA",
+        "LLM",
         "Desenvolvedor Front-End",
         "Engenheiro de Software",
         "React",
@@ -235,7 +237,7 @@ export const translations: Record<Lang, Dictionary> = {
         "Vinicius Machioni",
       ],
       twitterDescription:
-        "Front-End Engineer com React, Next.js e TypeScript, focado em acessibilidade WCAG 2.1 e performance com Core Web Vitals.",
+        "AI Engineer: front-end, back-end e IA, com React, Next.js, Node.js e LLMs. Foco em acessibilidade WCAG 2.1 e performance.",
     },
   },
   en: {
@@ -254,10 +256,10 @@ export const translations: Record<Lang, Dictionary> = {
     idioma: "Language",
     cursor: { ver: "View", abrir: "Open", codigo: "Code", escrever: "Write" },
     hero: {
-      olho: "Front-end engineer · React, Next.js and TypeScript",
+      olho: "AI Engineer · front-end, back-end and AI",
       status: "Open to remote roles",
       intro:
-        "I build *fast*, *accessible* interfaces, and go down to the API, the database and the deploy when the feature calls for it.",
+        "I build AI products end to end: the *fast*, *accessible* interface, the API and database behind it, and the model that solves the problem.",
       verProjetos: "See projects",
       baixarCv: "Download résumé",
       cvSr: " (PDF)",
@@ -265,13 +267,13 @@ export const translations: Record<Lang, Dictionary> = {
       rolar: "Scroll",
     },
     faixas: [
-      ["Performance", "Accessibility", "React", "Next.js", "TypeScript"],
-      ["LCP < 2 s", "WCAG 2.1", "Node.js", "PostgreSQL", "Playwright"],
+      ["Applied AI", "Front-end", "Back-end", "Performance", "Accessibility"],
+      ["LLMs", "React", "Next.js", "Node.js", "PostgreSQL", "WCAG 2.1"],
     ],
     manifesto: {
       anot: "How I work",
       texto:
-        "Front-end that doesn't stop at the edge. I care about the *millisecond* a page takes to show up, about people who browse *without a mouse*, and about the code someone else will maintain after me. An interface that excludes users is a broken interface.",
+        "AI that doesn't stop at the prompt. I care about the model that actually solves the problem, the *millisecond* a page takes to show up, people who browse *without a mouse*, and the code someone else will maintain after me. A product that excludes users is a broken product.",
     },
     projetos: {
       anot: "01 / Projects",
@@ -295,7 +297,7 @@ export const translations: Record<Lang, Dictionary> = {
           n: "02 · My own product",
           titulo: "Certeon",
           texto:
-            "Question bank for medical residency exams. It ingests exams from PDF, schedules study with spaced repetition and warns you when the answer an exam expects has changed in a newer guideline.",
+            "Question bank for medical residency exams. It ingests exams from PDF, generates questions with AI in the background, schedules study with spaced repetition and warns you when the answer an exam expects has changed in a newer guideline.",
           link: "Visit the site",
           linkSr: " of Certeon (opens in a new tab)",
           figcaption:
@@ -347,14 +349,14 @@ export const translations: Record<Lang, Dictionary> = {
     sobre: {
       fantasma: "About",
       anot: "02 / About",
-      titulo: "In production since 2023, *from pixel to deploy*",
+      titulo: "In production since 2023, *from interface to model*",
       paragrafos: [
-        "I've been building production web apps since 2023 with React, Next.js and TypeScript, focused on performance, accessibility and code someone else can maintain after me.",
+        "I'm an AI Engineer working across the whole stack: front-end in React and Next.js, back-end in Node.js with PostgreSQL, and the AI layer that connects them. I've been shipping production web apps since 2023, focused on performance, accessibility and code someone else can maintain after me.",
         "Today I build the React front-end of IAtrix, a management SaaS platform backed by C# and .NET. Before that, I led the rebuild of PUC Minas Poços de Caldas' portal.",
-        "When the interface needs an API, real-time updates or a data model that makes sense, I build it. That's how Ally-AI and Certeon came to be.",
+        "In my products, AI does real work instead of decorating the pitch: in Ally-AI, Gemini turns each accessibility failure into a code fix; in Certeon, questions are generated by AI in a background queue.",
       ],
       ficha: [
-        { dt: "Role", dd: "Front-end engineer" },
+        { dt: "Role", dd: "AI Engineer: front-end, back-end and AI" },
         { dt: "Now", dd: "React front-end at IAtrix" },
         {
           dt: "Education",
@@ -377,11 +379,12 @@ export const translations: Record<Lang, Dictionary> = {
     rodape: { anot: "Respects reduced motion · handmade", topo: "Back to top" },
     cvPath: "/CV-Vinicius-Machioni-EN.pdf",
     seo: {
-      title: "Vinicius Machioni | Front-End Engineer",
+      title: "Vinicius Machioni | AI Engineer",
       description:
-        "Front-End Engineer with React, Next.js and TypeScript since 2023, focused on WCAG 2.1 accessibility and Core Web Vitals, and full-stack when the feature demands it.",
+        "AI Engineer building AI products end to end: front-end in React and Next.js, back-end in Node.js and PostgreSQL, and LLM integration, focused on WCAG 2.1 accessibility and performance.",
       keywords: [
-        "Front-End Engineer",
+        "AI Engineer",
+        "LLM",
         "Front-End Developer",
         "Software Engineer",
         "React",
@@ -395,7 +398,7 @@ export const translations: Record<Lang, Dictionary> = {
         "Vinicius Machioni",
       ],
       twitterDescription:
-        "Front-End Engineer with React, Next.js and TypeScript, focused on WCAG 2.1 accessibility and performance with Core Web Vitals.",
+        "AI Engineer: front-end, back-end and AI, with React, Next.js, Node.js and LLMs. Focused on WCAG 2.1 accessibility and performance.",
     },
   },
 };
