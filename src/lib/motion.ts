@@ -109,6 +109,10 @@ export function iniciar(raiz: HTMLElement): () => void {
     const nome2 = SplitText.create(".nome .linha:nth-child(3) .ln", { type: "chars", charsClass: "char", aria: "none" }).chars;
     const rodape = SplitText.create(".rodape-nome .ln", { type: "chars", charsClass: "char", aria: "none" }).chars;
 
+    // Os textos do hero entram por máscara, não por fade: em qualquer quadro o texto visível já tem a cor final
+    // (o axe/Lighthouse mede contraste no meio da animação). No fim, tira a máscara para não cortar o anel de foco.
+    function semMascara(this: gsap.core.Tween) { gsap.set(this.targets(), { clipPath: "none" }); }
+
     // ---------- HERO: grade desce, wireframes piscam, letras sobem girando, foto abre ----------
     const heroTl = gsap
       .timeline({ paused: true, defaults: { ease: EASE } })
@@ -117,12 +121,12 @@ export function iniciar(raiz: HTMLElement): () => void {
       .set(".nome .ln", { visibility: "visible" }, 0)
       .from(nome1, { yPercent: 118, rotation: 9, transformOrigin: "0% 100%", duration: 1.25, stagger: 0.04 }, 0.02)
       .from(nome2, { yPercent: 118, rotation: 9, transformOrigin: "0% 100%", duration: 1.25, stagger: 0.04 }, 0.16)
-      .to(".hero-topo > *", { opacity: 1, y: 0, duration: 0.8, stagger: 0.08 }, 0.35)
+      .to(".hero-topo > *", { clipPath: "inset(0% 0% 0% 0%)", y: 0, duration: 0.8, stagger: 0.08, onComplete: semMascara }, 0.35)
       .to(".retrato-cortina", { yPercent: -101, duration: 1.3, ease: "expo.inOut" }, 0.35)
       .to(".retrato img", { scale: 1, duration: 1.8, ease: "expo.out" }, 0.5)
-      .to(".intro", { opacity: 1, y: 0, duration: 0.9 }, 0.55)
-      .to(".ctas", { opacity: 1, y: 0, duration: 0.9 }, 0.65)
-      .to(".rolar", { opacity: 1, y: 0, duration: 0.9 }, 0.8)
+      .to(".intro", { clipPath: "inset(0% 0% 0% 0%)", y: 0, duration: 0.9, onComplete: semMascara }, 0.55)
+      .to(".ctas", { clipPath: "inset(0% 0% 0% 0%)", y: 0, duration: 0.9, onComplete: semMascara }, 0.65)
+      .to(".rolar", { clipPath: "inset(0% 0% 0% 0%)", y: 0, duration: 0.9, onComplete: semMascara }, 0.8)
       .to(".mira", { opacity: 1, scale: 1, duration: 0.5, stagger: 0.05, ease: "back.out(2)" }, 1.1)
       .add(() => {
         blocos.forEach((b, i) => depois(() => b.classList.remove("wire"), 100 + i * 80));
@@ -256,12 +260,44 @@ export function iniciar(raiz: HTMLElement): () => void {
         casos.removeEventListener("focusin", noFoco);
       };
     });
+    // Celular e tablet: cada caso é mais alto que a tela, então nada fica preso. A rolagem é vertical,
+    // mas tudo chega pelas laterais acompanhando o dedo: o número atravessa, o texto vem da esquerda,
+    // a demo vem da direita girando, e um contador fixo mostra em qual dos 3 casos você está.
     mm.add("(max-width: 1023.98px)", () => {
-      cartoes.forEach((c) => {
-        gsap.from([...$(".caso-texto", c).children, $(".palco", c)], {
-          y: 40, opacity: 0, duration: 1, ease: EASE, stagger: 0.07,
-          scrollTrigger: { trigger: c, start: "top 80%", once: true },
+      const conta = $(".casos-conta");
+      const total = String(cartoes.length).padStart(2, "0");
+      gsap.fromTo(".casos-barra i", { scaleX: 0 }, {
+        scaleX: 1, ease: "none",
+        scrollTrigger: { trigger: trilho, start: "top 55%", end: "bottom 55%", scrub: true },
+      });
+      gsap.from(".casos-barra", { y: -16, opacity: 0, duration: 0.6, ease: EASE, scrollTrigger: { trigger: casos, start: "top 70%", once: true } });
+      cartoes.forEach((c, i) => {
+        ScrollTrigger.create({
+          trigger: c, start: "top 55%", end: "bottom 55%",
+          onToggle: (s) => { if (s.isActive) conta.textContent = `${String(i + 1).padStart(2, "0")} / ${total}`; },
         });
+        gsap.fromTo($(".caso-num", c), { xPercent: 60 }, {
+          xPercent: -90, ease: "none",
+          scrollTrigger: { trigger: c, start: "top bottom", end: "bottom top", scrub: true },
+        });
+        gsap.fromTo($(".caso-texto", c).children, { x: -90, opacity: 0 }, {
+          x: 0, opacity: 1, ease: "power2.out", stagger: 0.1,
+          scrollTrigger: { trigger: c, start: "top 92%", end: "top 40%", scrub: 0.5 },
+        });
+        const palco = $(".palco", c);
+        gsap.fromTo(palco, { xPercent: 65, rotation: 8, scale: 0.84 }, {
+          xPercent: 0, rotation: 0, scale: 1, ease: "power2.out",
+          scrollTrigger: { trigger: palco, start: "top bottom", end: "top 45%", scrub: 0.5 },
+        });
+      });
+    });
+
+    // Outros projetos no celular: a imagem de cada linha abre de lado e o zoom assenta
+    mm.add("(max-width: 900px)", () => {
+      $$(".l-img").forEach((el, i) => {
+        gsap.timeline({ scrollTrigger: { trigger: el, start: "top 95%", end: "top 55%", scrub: 0.5 } })
+          .fromTo(el, { clipPath: i % 2 ? "inset(0% 0% 0% 100%)" : "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", ease: "power2.inOut" })
+          .fromTo($("img", el), { scale: 1.3 }, { scale: 1, ease: "power2.out" }, 0);
       });
     });
 

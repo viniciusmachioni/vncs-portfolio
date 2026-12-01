@@ -11,6 +11,7 @@
   --red: #d0202e;             /* carmim: formas, faixas, texto grande */
   --red-claro: #f2505c;       /* vermelho para texto pequeno no preto: 5,4:1 */
   --verde: #1d6b45;
+  --verde-claro: #3ddc84; /* verde sobre o fundo preto (o mesmo do ponto de status) */
 
   /* telas falsas das demos (claras, parecem produto de verdade) */
   --ui: #f6f4f0; --ui-2: #e6e2da; --ui-tinta: #16151a; --ui-tinta-2: #4a4852; --ui-linha: rgba(22, 21, 26, 0.14);
@@ -251,7 +252,8 @@ ul, ol { list-style: none; }
 .caso-texto { grid-column: 1 / 6; display: grid; gap: 1.1rem; justify-items: start; position: relative; z-index: 1; }
 .palco { grid-column: 6 / 13; position: relative; z-index: 1; }
 .caso-n { font-family: var(--f-mono); font-size: 0.78rem; color: var(--red-claro); text-transform: uppercase; }
-.caso h3 { font-size: clamp(2.4rem, 4.6vw, 4.4rem); line-height: 0.95; letter-spacing: -0.035em; font-weight: 850; font-variation-settings: "wdth" 112; }
+/* menor e mais leve que o título da seção, para não disputar com "Projetos" */
+.caso h3 { font-size: clamp(1.9rem, 3.2vw, 3rem); line-height: 1; letter-spacing: -0.03em; font-weight: 700; font-variation-settings: "wdth" 104; }
 .caso-texto > p { color: var(--osso-2); max-width: 44ch; }
 .caso-texto strong { color: var(--osso); }
 .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -291,7 +293,7 @@ ul, ol { list-style: none; }
 .tela-site img { width: 100%; height: 100%; object-fit: cover; }
 .esq { position: absolute; left: 0; right: 0; z-index: 1; opacity: 0; background: linear-gradient(100deg, #e6e2da 30%, #f3f0ea 50%, #e6e2da 70%) 0 0 / 300% 100%; border-bottom: 2px solid #f6f4f0; }
 .lcp-alvo { position: absolute; left: 0; right: 0; z-index: 2; outline: 2px solid #28c840; outline-offset: -2px; }
-.lcp-alvo b { position: absolute; left: 8px; top: 8px; font: 600 0.62rem var(--f-mono); text-transform: uppercase; background: #1f8a55; color: #fff; padding: 0.25rem 0.45rem; border-radius: 3px; }
+.lcp-alvo b { position: absolute; left: 8px; top: 8px; font: 600 0.62rem var(--f-mono); text-transform: uppercase; background: #1b7a4b; color: #fff; padding: 0.25rem 0.45rem; border-radius: 3px; }
 .lcp-medidor { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 1rem; background: var(--ui); color: var(--ui-tinta); border: 1px solid var(--ui-linha); border-radius: 8px; padding: 0.7rem 0.9rem; }
 .lcp-medidor .anot { color: var(--ui-tinta-2); }
 .lcp-num { font: 700 clamp(1.5rem, 2.6vw, 2.2rem)/1 var(--f-sans); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; min-width: 4.2ch; color: var(--red); display: inline-block; }
@@ -339,7 +341,7 @@ ul, ol { list-style: none; }
 .a-selo { display: grid; }
 .a-selo b { grid-area: 1 / 1; justify-self: start; font: 600 0.66rem var(--f-mono); padding: 0.3rem 0.5rem; border-radius: 4px; white-space: nowrap; }
 .a-ruim { background: var(--red); color: #fff; opacity: 0; }
-.a-bom { background: #1f8a55; color: #fff; }
+.a-bom { background: #1b7a4b; color: #fff; }
 .a-diff { background: #050506; color: #e9e6df; border: 1px solid var(--linha); border-radius: 6px; padding: 0.5rem 0.65rem; font: 0.72rem/1.65 var(--f-mono); overflow: hidden; }
 .a-diff span { display: block; }
 .d-menos { color: #ff8f99; }
@@ -364,6 +366,8 @@ ul, ol { list-style: none; }
   .horizontal .caso-num { top: auto; bottom: -0.05em; right: max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad))); font-size: min(34vw, 30rem); }
   .horizontal .casos-barra { display: block; position: absolute; left: var(--pad); right: var(--pad); bottom: 1.5rem; height: 2px; background: var(--linha); z-index: 3; }
   .horizontal .casos-barra i { display: block; height: 100%; background: var(--red); transform: scaleX(0); transform-origin: left; }
+  .horizontal .casos-trilha { display: block; height: 100%; }
+  .horizontal .casos-conta { display: none; }
   .horizontal .casos-dica { display: block; position: absolute; right: 0; top: 1.25rem; color: var(--red-claro); }
 }
 
@@ -378,6 +382,33 @@ ul, ol { list-style: none; }
 .l-n { font: 500 0.75rem var(--f-mono); color: var(--red-claro); }
 .l-t { font-size: clamp(1.6rem, 3vw, 2.6rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1; font-variation-settings: "wdth" 110; transition: transform 0.5s var(--sai), color 0.3s; }
 .l-d { color: var(--osso-2); }
+.l-img { display: none; }
+
+/* Celular e tablet: a rolagem segue vertical, mas os casos chegam pelas laterais (motion.ts) */
+@media (max-width: 1023.98px) {
+  .js .casos-barra {
+    display: flex; align-items: center; gap: 0.75rem; width: max-content; margin: 0 var(--pad) 0 auto;
+    position: sticky; top: calc(var(--topo) + 0.75rem); z-index: 5;
+    padding: 0.55rem 0.9rem; border: 1px solid var(--linha-forte); border-radius: 999px;
+    background: rgba(10, 10, 11, 0.82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  }
+  .js .casos-trilha { display: block; width: 4.5rem; height: 2px; background: var(--linha-forte); overflow: hidden; }
+  .js .casos-barra i { display: block; height: 100%; background: var(--red); transform: scaleX(0); transform-origin: left; }
+  .casos-conta { font: 500 0.72rem var(--f-mono); color: var(--osso); letter-spacing: 0.04em; }
+  .js .caso-num { will-change: transform; }
+  /* corta aqui o que chega pelas laterais: no celular, o clip do body não impede o Chrome de alargar a página */
+  .casos { overflow-x: clip; }
+}
+@media (max-width: 900px) {
+  .l-img {
+    display: block; grid-column: 2; margin-top: 0.6rem; aspect-ratio: 16 / 10; overflow: hidden;
+    border-radius: 10px; border: 1px solid var(--linha);
+  }
+  .l-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+}
+@media (hover: none) {
+  .botao:active, .link:active, .repetir:active { transform: scale(0.96); }
+}
 @media (hover: hover) and (pointer: fine) {
   .lista li:hover::before { transform: scaleY(1); transform-origin: top; }
   .lista li:hover .l-t { transform: translateX(14px); color: var(--red-claro); }
@@ -406,6 +437,7 @@ ul, ol { list-style: none; }
 .ficha div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: 0.9rem 0; border-top: 1px solid var(--linha); }
 .ficha div:last-child { border-bottom: 1px solid var(--linha); }
 .ficha dt { font: 0.72rem var(--f-mono); text-transform: uppercase; color: var(--red-claro); padding-top: 0.25rem; }
+.ficha dt.ok { color: var(--verde-claro); }
 .stack { margin-top: clamp(3rem, 8vh, 5rem); display: grid; gap: 1rem; position: relative; z-index: 1; }
 
 /* Contato: o bloco vermelho abre com a rolagem */
@@ -441,7 +473,7 @@ ul, ol { list-style: none; }
 /* ---------- Estados iniciais (só com JS; o GSAP leva ao estado final). Sem JS, a página já está completa. ---------- */
 .js:not(.remonta) [data-reveal] { opacity: 0; transform: translateY(26px); }
 .js:not(.remonta) .grade span { transform: scaleY(0); }
-.js:not(.remonta) .hero-topo > *, .js:not(.remonta) .intro, .js:not(.remonta) .ctas, .js:not(.remonta) .rolar { opacity: 0; transform: translateY(18px); }
+.js:not(.remonta) .hero-topo > *, .js:not(.remonta) .intro, .js:not(.remonta) .ctas, .js:not(.remonta) .rolar { clip-path: inset(0% 0% 100% 0%); transform: translateY(18px); }
 .js:not(.remonta) .retrato-cortina { display: block; position: absolute; inset: -1px; background: var(--fundo); }
 .js:not(.remonta) .mira { opacity: 0; transform: scale(0.4); }
 .js:not(.remonta) .nome .ln { visibility: hidden; }

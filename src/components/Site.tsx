@@ -194,7 +194,7 @@ function Pagina({ lang, t }: { lang: Lang; t: Dictionary }) {
           </header>
 
           <div className="casos">
-            <div className="casos-barra" aria-hidden="true"><i /></div>
+            <div className="casos-barra" aria-hidden="true"><span className="casos-trilha"><i /></span><b className="casos-conta">01 / 0{casos.length}</b></div>
             <div className="casos-trilho">
               {casos.map((p, i) => {
                 const c = t.projetos.casos[i];
@@ -247,6 +247,10 @@ function Pagina({ lang, t }: { lang: Lang; t: Dictionary }) {
                     <span className="l-n">0{i + 4}</span>
                     <span className="l-t">{p.title}</span>
                     <span className="l-d">{o.d}</span>
+                    {/* No celular não há cursor para a prévia seguir: a imagem entra na própria linha */}
+                    <span className="l-img" aria-hidden="true">
+                      <Image src={p.image} alt="" width={1280} height={800} sizes="(max-width: 900px) 80vw, 1px" />
+                    </span>
                     <a className="link" href={p.liveUrl ?? p.codeUrl} target="_blank" rel="noopener" data-cursor={p.liveUrl ? t.cursor.abrir : t.cursor.codigo}>
                       {o.link}<span className="sr">{o.sr}</span> <span aria-hidden="true">↗</span>
                     </a>
@@ -275,7 +279,7 @@ function Pagina({ lang, t }: { lang: Lang; t: Dictionary }) {
             </div>
             <dl className="ficha">
               {t.sobre.ficha.map((f) => (
-                <div key={f.dt} data-reveal=""><dt>{f.dt}</dt><dd>{f.dd}</dd></div>
+                <div key={f.dt} data-reveal=""><dt className={f.ok ? "ok" : undefined}>{f.dt}</dt><dd>{f.dd}</dd></div>
               ))}
             </dl>
           </div>

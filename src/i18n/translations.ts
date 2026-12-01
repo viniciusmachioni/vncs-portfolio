@@ -55,7 +55,7 @@ export interface Dictionary {
     anot: string;
     titulo: string;
     paragrafos: string[];
-    ficha: { dt: string; dd: string }[];
+    ficha: { dt: string; dd: string; ok?: boolean }[];
     stackAnot: string;
     stackRotulo: string;
   };
@@ -114,15 +114,15 @@ export const translations: Record<Lang, Dictionary> = {
         "IA que não para no prompt. Eu cuido do modelo que resolve o problema de verdade, do *milissegundo* que a página leva para aparecer, de quem navega *sem mouse* e do código que outra pessoa vai manter depois de mim. Produto que exclui usuário é produto quebrado.",
     },
     projetos: {
-      anot: "01 / Projetos",
-      titulo: "Três estudos de caso",
+      anot: "01 / Três estudos de caso",
+      titulo: "Projetos",
       dica: "continue rolando →",
       tecnologias: "Tecnologias",
       repetir: "Repetir",
       repetirSr: " a demonstração",
       casos: [
         {
-          n: "01 · Portal institucional",
+          n: "Portal institucional",
           titulo: "PUC Minas Poços",
           texto:
             "Reestruturação do portal da universidade, hoje no ar e em uso por alunos, professores e candidatos. Com lazy loading e uma nova estratégia de renderização, o LCP das páginas principais caiu para **menos de 2 s**, sobre uma base de componentes que o time adotou.",
@@ -132,7 +132,7 @@ export const translations: Record<Lang, Dictionary> = {
             "O portal da PUC Minas Poços carrega enquanto o LCP cai de 9 segundos para menos de 2.",
         },
         {
-          n: "02 · Produto próprio",
+          n: "Produto próprio",
           titulo: "Certeon",
           texto:
             "Banco de questões para provas de residência médica, em produção e com assinantes pagantes. Ingere provas em PDF, gera questões com IA em segundo plano, organiza o estudo com repetição espaçada e avisa quando a conduta cobrada na prova já mudou numa diretriz mais nova.",
@@ -142,7 +142,7 @@ export const translations: Record<Lang, Dictionary> = {
             "Demonstração: uma questão é respondida, corrigida, e aparece o aviso de que a diretriz mudou.",
         },
         {
-          n: "03 · Acessibilidade com IA",
+          n: "Acessibilidade com IA",
           titulo: "Ally-AI",
           texto:
             "Um motor sobre Chrome headless, com Puppeteer e axe-core, aponta falhas de contraste, ARIA e foco de teclado (WCAG 2.1). Depois o Gemini transforma cada violação numa correção de código concreta. Rodei no meu portfólio antigo: **90 elementos** com contraste abaixo do mínimo, todos por causa do roxo.",
@@ -201,7 +201,7 @@ export const translations: Record<Lang, Dictionary> = {
           dd: "Ciência da Computação, PUC Minas. Pós em Arquitetura de Software, Ciência de Dados e Cybersecurity, em andamento",
         },
         { dt: "Idiomas", dd: "Português nativo, inglês avançado" },
-        { dt: "Disponível", dd: "Vagas 100% remotas: CLT, PJ ou contractor" },
+        { dt: "Disponível", dd: "Vagas 100% remotas: CLT, PJ ou contractor", ok: true },
       ],
       stackAnot: "Stack",
       stackRotulo: "Tecnologias principais",
@@ -276,15 +276,15 @@ export const translations: Record<Lang, Dictionary> = {
         "AI that doesn't stop at the prompt. I care about the model that actually solves the problem, the *millisecond* a page takes to show up, people who browse *without a mouse*, and the code someone else will maintain after me. A product that excludes users is a broken product.",
     },
     projetos: {
-      anot: "01 / Projects",
-      titulo: "Three case studies",
+      anot: "01 / Three case studies",
+      titulo: "Projects",
       dica: "keep scrolling →",
       tecnologias: "Technologies",
       repetir: "Replay",
       repetirSr: " the demo",
       casos: [
         {
-          n: "01 · University portal",
+          n: "University portal",
           titulo: "PUC Minas Poços",
           texto:
             "Rebuild of the university's portal, now live and used by students, faculty and applicants. With lazy loading and a new rendering strategy, the main pages' LCP dropped to **under 2 s**, on top of a component base the team adopted.",
@@ -294,7 +294,7 @@ export const translations: Record<Lang, Dictionary> = {
             "The PUC Minas Poços portal loads while the LCP drops from 9 seconds to under 2.",
         },
         {
-          n: "02 · My own product",
+          n: "My own product",
           titulo: "Certeon",
           texto:
             "Question bank for medical residency exams, live and with paying subscribers. It ingests exams from PDF, generates questions with AI in the background, schedules study with spaced repetition and warns you when the answer an exam expects has changed in a newer guideline.",
@@ -304,7 +304,7 @@ export const translations: Record<Lang, Dictionary> = {
             "Demo: a question is answered and graded, then a notice shows that the guideline has changed.",
         },
         {
-          n: "03 · Accessibility SaaS",
+          n: "Accessibility SaaS",
           titulo: "Ally-AI",
           texto:
             "An engine on headless Chrome, with Puppeteer and axe-core, flags contrast, ARIA and keyboard focus failures (WCAG 2.1). Then Gemini turns each violation into a concrete code fix. I ran it on my old portfolio: **90 elements** below the minimum contrast, all because of the purple.",
@@ -363,7 +363,7 @@ export const translations: Record<Lang, Dictionary> = {
           dd: "B.Sc. in Computer Science, PUC Minas. Postgraduate studies in Software Architecture, Data Science and Cybersecurity, in progress",
         },
         { dt: "Languages", dd: "Native Portuguese, advanced English" },
-        { dt: "Available", dd: "Fully remote roles: full-time, contractor or freelance" },
+        { dt: "Available", dd: "Fully remote roles: full-time, contractor or freelance", ok: true },
       ],
       stackAnot: "Stack",
       stackRotulo: "Main technologies",
